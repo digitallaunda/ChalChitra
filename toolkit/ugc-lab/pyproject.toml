@@ -1,0 +1,6 @@
+[project]
+name = "ugc-lab"
+version = "0.1.0"
+description = "Zero-spend-first UGC video pipeline orchestrated by Claude Code"
+requires-python = ">=3.10,<3.14"
+dependencies = ["pyyaml", "pillow", "edge-tts", "kokoro-onnx", "onnxruntime", "gradio_client"]

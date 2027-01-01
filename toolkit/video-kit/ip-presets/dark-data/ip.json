@@ -1,0 +1,7 @@
+{
+  "preset": "dark-data",
+  "look": "Dark canvas with a faint grid, big grotesk type, mono labels, counters and cards; one accent colour for good, one alert colour for bad",
+  "fonts": ["Space Grotesk", "JetBrains Mono"],
+  "music": "TECH",
+  "captions": "light plate, dark text, phrase chunks, bottom at y=1392"
+}

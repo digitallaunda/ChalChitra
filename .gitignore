@@ -1,0 +1,33 @@
+# ChalChitra keeps code, skills, rules, presets, brand files, research notes and scripts in git.
+# Media, models, renders, downloaded study material and the user's books stay out (too large, or not ours to share).
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+*.mp4
+*.mov
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.f32
+*.heic
+out/
+vo/
+vo_v*/
+hook_tests*/
+deliver/
+Research/sample/
+Research/Sources/books/
+Research/voice-lab/**/out/
+Research/voice-lab/raw/
+Research/voice-lab/pack/
+Research/voice-lab/v3/
+Research/hook-backtest/_private/
+**/source/raw/
+**/qa/open.png
+**/qa/sheet.png
+.claude/settings.local.json
+*.env
+.env*
+LOG_BOOK/

@@ -1,0 +1,13 @@
+{
+ "variant": "v3",
+ "clips": [
+  "projects/sample-project/generated/hook.mp4",
+  "projects/sample-project/generated/detail.mp4",
+  "projects/sample-project/generated/cta.mp4"
+ ],
+ "captions": 3,
+ "caption_safe_zone_issues": [],
+ "music": null,
+ "label": "AI-generated footage \u00b7 Sample video",
+ "export": "projects/sample-project/exports/sample-project_v3.mp4"
+}

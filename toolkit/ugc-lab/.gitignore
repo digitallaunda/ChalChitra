@@ -1,0 +1,10 @@
+.venv/
+.env
+models/
+__pycache__/
+projects/*/
+!projects/_template/
+!projects/sample-project/
+projects/*/generated/
+projects/*/exports/
+projects/*/audio/lines/

@@ -1,0 +1,6 @@
+motion-graphics-skills https://github.com/charlie947/motion-graphics-skills.git 229022ebca76972e119e36ada23a1648d51665ab
+motion-skills https://github.com/iart-ai/motion-skills.git bb5a3ce666110855a3437de2f70e9968c408e005
+motionmaxxing https://github.com/Tejashmakwana/motionmaxxing.git 8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c
+onetake https://github.com/feitangyuan/onetake.git 415758128aa45cc54340df40d8109363447f582e
+product-launch-motion https://github.com/AbubakrChan/product-launch-motion.git b25b1630ecdebfe1fccf513256b2e7b8fd91a2c2
+video-shotcraft https://github.com/Vincentwei1021/video-shotcraft.git 310330cadcf41f5d2b15ee1c908d629e26d0a324

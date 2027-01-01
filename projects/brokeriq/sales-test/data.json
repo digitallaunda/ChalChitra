@@ -1,0 +1,22 @@
+{
+  "_about": "What every episode of this IP must have before a script is written (skill research-intake). Edit before locking.",
+  "fields": [
+    {
+      "key": "core_claim",
+      "label": "The one main point of the episode",
+      "required": true
+    },
+    {
+      "key": "proof",
+      "label": "A number or concrete example that proves it",
+      "required": true
+    }
+  ],
+  "allowed_tiers": [
+    1,
+    2,
+    3
+  ],
+  "min_sources_for_tier3_numbers": 2,
+  "topic_sources": []
+}

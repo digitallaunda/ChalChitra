@@ -1,0 +1,10 @@
+# final set: hooks that pass score (>= 11/14, Truth 2). Payoff word in *asterisks*, " | " = short pause.
+# voice: hi-IN-MadhurNeural +25% (hook_measure.py default). wav = hook_tests/hook<N>.wav in this order.
+अस्सी लाख का flat *महंगा* लगा | budget भी अस्सी लाख
+Budget से *तीस* लाख ज़्यादा | फिर भी affordable लगा
+Budget अस्सी लाख? | पहले *एक* करोड़ बीस लाख दिखाओ
+वही डेढ़ करोड़ | पहले *महंगा* | फिर affordable
+पहला flat *बेचो* मत | सिर्फ़ दिखाओ
+Site visit का पहला flat | *बेचने* के लिए मत दिखाओ
+सालों पुराने agents भी *बहक* गए | एक listing price से
+Budget वाला flat *पहले* मत दिखाओ | पहले ये दिखाओ

@@ -1,0 +1,49 @@
+{
+  "_about": "What every RealtyIndex episode (one location / micro-market) must have before a script is written.",
+  "fields": [
+    {
+      "key": "location",
+      "label": "The exact location / micro-market and city",
+      "required": true
+    },
+    {
+      "key": "rate",
+      "label": "Price or rate range for the location (per sq ft or ticket size)",
+      "required": true,
+      "needs_date": true
+    },
+    {
+      "key": "connectivity",
+      "label": "Connectivity fact: metro, highway, airport, travel time",
+      "required": true
+    },
+    {
+      "key": "driver",
+      "label": "The one reason this location is moving (project, infrastructure, policy)",
+      "required": true
+    },
+    {
+      "key": "who",
+      "label": "Who should buy or sell here (buyer type, budget)",
+      "required": false
+    },
+    {
+      "key": "risk",
+      "label": "One honest drawback or risk",
+      "required": true
+    }
+  ],
+  "allowed_tiers": [
+    1,
+    2,
+    3
+  ],
+  "min_sources_for_tier3_numbers": 2,
+  "topic_sources": [
+    "https://mzzi.in/brokeriq/ (Market Insights guides)",
+    "state RERA portals",
+    "official circle-rate / ready-reckoner pages",
+    "metro / highway authority pages"
+  ],
+  "confirmed": "user, 2026-11-30"
+}

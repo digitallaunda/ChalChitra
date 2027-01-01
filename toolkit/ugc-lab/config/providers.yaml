@@ -1,0 +1,37 @@
+# Generation providers. Order of preference after the brief's preferred_provider.
+# Nothing paid is ever enabled here; paid options are listed as disabled notes only.
+fallback_order: [manual_import, hf_space, local_broll]
+
+providers:
+  local_broll:
+    enabled: true
+    cost: free (local ffmpeg)
+    makes: product close-ups and lifestyle b-roll from the client's real photos
+
+  endcard:
+    enabled: true
+    cost: free (local Pillow + ffmpeg)
+
+  manual_import:
+    enabled: true
+    cost: free here; whatever generated the clip is the user's choice
+    makes: any shot, from clips the user drops into generated/incoming/<beat>.mp4
+
+  hf_space:
+    # Wan 2.2 I2V-A14B (Apache-2.0 weights, commercial use allowed) on a public ZeroGPU Space.
+    # Verified 2026-10-15: Space RUNNING; ZeroGPU quota per HF docs = anonymous 2 min/day,
+    # free account 5 min/day (set HF_TOKEN in .env), PRO 40 min. Zero cost; uploads the
+    # beat's image + prompt to Hugging Face, so the brief must set data_sharing.allow_upload.
+    enabled: true
+    space: zerogpu-aoti/wan2-2-fp8da-aoti-faster
+    api_name: /generate_video
+    kwargs:
+      input_image: "{image}"
+      prompt: "{prompt}"
+      duration_seconds: "{duration}"
+    max_seconds: 5
+    verified_terms: "2026-10-15: public ZeroGPU Space, gradio_client allowed per Gradio docs, HF ZeroGPU quotas apply"
+    quota_note: "2 min/day anonymous, 5 min/day with a free HF_TOKEN"
+
+# Paid providers: deliberately absent. Add one only with explicit user approval and
+# a per-request cost estimate in its preflight().

@@ -1,0 +1,234 @@
+{
+ "pass": false,
+ "blockers": 6,
+ "warnings": 21,
+ "film_sha256": "7333f31e53dee97033faec7d09985136daa787f8889231c84acb1cc3ee42281d",
+ "date": "2026-11-30 00:45:48",
+ "results": [
+  [
+   "OK",
+   "TECH",
+   "resolution 1080x1920 (need 1080x1920)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "frame rate 30/1 (need 30/1)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "audio aac (need aac)"
+  ],
+  [
+   "WARN",
+   "TECH",
+   "duration 62.4 s (target 12-60, hard limit 90)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "file size 18 MB (target <= 50, hard limit 100)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "loudness -14.0 LUFS (need -14 ± 1.5)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "true peak -2.6 dBFS (need <= -1.0)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "dead air: none"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "motion in the first 0.6 s: frame difference 4.51 (need >= 0.4; 0 = frozen opening)"
+  ],
+  [
+   "OK",
+   "SCENE",
+   "no frozen stretch of 2.5 s or more"
+  ],
+  [
+   "BLOCKER",
+   "HOOK",
+   "hooks designed by the hook-designer agent (Fable 5.2)"
+  ],
+  [
+   "BLOCKER",
+   "HOOK",
+   "a hook was chosen by the user (CHOSEN: in source/hooks.md)"
+  ],
+  [
+   "WARN",
+   "BRAND",
+   "video is not inside an IP (legacy layout): no brand check possible"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 13-13s: \"LIVING\" (#roomT text) contrast 2.2:1, worst 2.2:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 13-13s: \"BEDROOM\" (#roomT text) contrast 2.2:1, worst 2.2:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 13-13s: \"KITCHEN\" (#roomT text) contrast 2.2:1, worst 2.2:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 47-47s: \"LIVING\" (#roomT text) contrast 1.9:1, worst 1.9:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 47-47s: \"BEDROOM\" (#roomT text) contrast 1.9:1, worst 1.9:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 47-49s: \"KITCHEN\" (#roomT text) contrast 1.9:1, worst 1.9:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 49-49s: \"LIVING\" (#roomT text) contrast 1.9:1, worst 1.3:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "LAYOUT",
+   "text hard to read against what is behind it, 49-49s: \"BEDROOM\" (#roomT text) contrast 1.9:1, worst 1.3:1 (need 3:1 on average and no part below 1.5:1)"
+  ],
+  [
+   "WARN",
+   "SCENE",
+   "21 words on screen at 21-26s (keep to one idea: 16 words or fewer)"
+  ],
+  [
+   "WARN",
+   "SCENE",
+   "20 words on screen at 36-36s (keep to one idea: 16 words or fewer)"
+  ],
+  [
+   "WARN",
+   "SCENE",
+   "18 words on screen at 42-45s (keep to one idea: 16 words or fewer)"
+  ],
+  [
+   "WARN",
+   "SCENE",
+   "17 words on screen at 48-50s (keep to one idea: 16 words or fewer)"
+  ],
+  [
+   "WARN",
+   "SCENE",
+   "25 words on screen at 51-58s (keep to one idea: 16 words or fewer)"
+  ],
+  [
+   "BLOCKER",
+   "HOOK",
+   "hook text fully visible at 1s (need text by 0.5 s)"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "VO lengths in film.html match the wav files"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "captions: 9 entries for 9 VO lines"
+  ],
+  [
+   "WARN",
+   "TIMING",
+   "captions are timed by text length, not by the spoken words: run tools/captions.py and pass CAPT to IP.captions"
+  ],
+  [
+   "BLOCKER",
+   "CAPTIONS",
+   "caption text differs from the script in l1, l2, l3, l4, l5, l6, l7, l8, l9"
+  ],
+  [
+   "OK",
+   "CAPTIONS",
+   "every caption phrase is 6 words or fewer"
+  ],
+  [
+   "OK",
+   "SOUND",
+   "28 SFX cues"
+  ],
+  [
+   "WARN",
+   "VOICE",
+   "l2: 205 WPM (window 105-195): \"क्योंकि फ़्लैट के तीन size होते हैं.\""
+  ],
+  [
+   "OK",
+   "VOICE",
+   "9 lines transcribed (heard text is in the report for the reviewer)"
+  ],
+  [
+   "WARN",
+   "SYNC",
+   "\"rera\" shown at 0.5s, said at about 46.5s"
+  ],
+  [
+   "WARN",
+   "SYNC",
+   "\"rera\" shown at 48.0s, said at about 46.5s"
+  ],
+  [
+   "WARN",
+   "FACTS",
+   "no source/facts.md: numbers checked against article.md only"
+  ],
+  [
+   "BLOCKER",
+   "FACTS",
+   "numbers on screen/captions NOT found in the source: 749, 792, 842, 4978, 7164, 7667"
+  ],
+  [
+   "WARN",
+   "FACTS",
+   "no script table in source/script.md: on-screen words not traced"
+  ],
+  [
+   "BLOCKER",
+   "RIGHTS",
+   "ASSETS CHECK FAILED:  - assets/mzzi-logo.png has no licence entry (assets.py add ...)  - film.html uses assets/mzzi-logo.png with no licence entry  - film.html loads a remote file (https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@): download it and log it"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "no long passage copied from a copyrighted source"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "NOTES.md with decisions and what was learned"
+  ],
+  [
+   "OK",
+   "NOVELTY",
+   "opening and key frames differ from the other episodes"
+  ],
+  [
+   "OK",
+   "NOVELTY",
+   "the hook line is new in this IP"
+  ]
+ ]
+}

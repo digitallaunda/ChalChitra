@@ -1,0 +1,54 @@
+# Copy this folder to projects/<your-project>/ and replace every REPLACE_ME.
+# Validation refuses to run while any REPLACE_ME remains.
+
+project_name: REPLACE_ME            # folder-safe, e.g. acme-bottle-oct26
+brand_name: REPLACE_ME
+product_name: REPLACE_ME
+product_category: REPLACE_ME        # e.g. kitchenware, skincare, taxi service
+
+target_country: REPLACE_ME          # e.g. GB
+target_audience: REPLACE_ME         # one sentence
+language: en
+accent: REPLACE_ME                  # e.g. en-GB; must match an available TTS voice
+
+# Real product photos supplied by the client. Paths are relative to this folder.
+product_images:
+  - assets/REPLACE_ME.jpg
+
+# Only claims you have verified. Every line in the script must trace back here.
+verified_facts:
+  - claim: REPLACE_ME
+    source: REPLACE_ME               # URL, packaging photo, client email, ...
+
+offer: ""                           # leave empty if there is no approved offer
+cta: REPLACE_ME                     # e.g. "Shop now at example.com"
+
+creator:
+  type: synthetic                   # synthetic | real_person | none
+  description: REPLACE_ME           # look bible: age range, style, setting
+  claims_personal_use: false        # must stay false for synthetic creators
+  consent_on_file: false            # required true for real_person
+
+video_style: review                 # review | unboxing | demo | problem_solution | lifestyle | talking_head | founder | broll_only
+duration_s: 20
+aspect_ratio: "9:16"
+
+brand_assets:
+  logo: ""                          # e.g. assets/logo.png (transparent PNG)
+  colours: []                       # e.g. ["#0E1420", "#FAE31E"]
+
+disclosure:
+  show_ai_label: true               # on-screen "AI-generated presenter" label
+  extra_text: ""                    # e.g. "Ad" / "Paid partnership"
+
+budget_ceiling_gbp: 0               # zero-spend default
+preferred_provider: local_broll     # see config/providers.yaml
+
+tts:
+  engine: edge                      # edge | kokoro | file
+  voice: REPLACE_ME                 # e.g. en-GB-LibbyNeural, or audio/voiceover.wav for engine: file
+
+settings: {}                        # optional overrides of config/defaults.yaml
+
+data_sharing:
+  allow_upload: false               # true only with client approval: lets remote providers receive assets

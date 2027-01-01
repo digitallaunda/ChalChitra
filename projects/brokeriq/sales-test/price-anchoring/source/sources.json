@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S1",
+    "url": "https://mzzi.in/brokeriq/price-anchoring-ka-jaadu/",
+    "title": "Price Anchoring Ka Jaadu — Pehle Kya Dikhao Ki Sasta Lage",
+    "tier": 1,
+    "fetched": "2026-11-29",
+    "file": "source/S1.md",
+    "words": 1999,
+    "note": "Brand article supplied by user",
+    "licence": "brand's own content: free to use for this brand"
+  },
+  {
+    "id": "S2",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+    "title": "The Prize in Economic Sciences 2002 - Press release - NobelPrize.org",
+    "tier": 2,
+    "fetched": "2026-11-29",
+    "file": "source/S2.md",
+    "words": 612,
+    "note": "Official Nobel Prize press release, 2002 economics (prize authority)",
+    "licence": "official / public record: facts may be cited, name the authority"
+  },
+  {
+    "id": "S3",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+    "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2002 - NobelPrize.org",
+    "tier": 2,
+    "fetched": "2026-11-29",
+    "file": "source/S3.md",
+    "words": 157,
+    "note": "Official Nobel Prize summary page, 2002 economics",
+    "licence": "official / public record: facts may be cited, name the authority"
+  },
+  {
+    "id": "S4",
+    "url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf",
+    "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 185, 1974)",
+    "tier": 3,
+    "fetched": "2026-11-29",
+    "file": "source/S4.md",
+    "words": 8911,
+    "note": "Tversky & Kahneman (1974), Science 185:1124-1131, original paper (course-hosted copy); text extracted with pdftotext from raw/S4.html (fetch.py saved PDF bytes only)",
+    "licence": "copyrighted: facts only, in our own words; a quote stays under 25 words with the source named"
+  },
+  {
+    "id": "S5",
+    "url": "https://courses.eller.arizona.edu/mgmt/delaney/p_chapter13.pdf",
+    "title": "Chapter 13: Anchoring and Adjustment (textbook chapter, adapted from Plous 1989)",
+    "tier": 3,
+    "fetched": "2026-11-29",
+    "file": "source/S5.md",
+    "words": 3411,
+    "note": "Textbook chapter 13 'Anchoring and Adjustment' (footnote: adapted from Plous 1989; consistent with Plous, The Psychology of Judgment and Decision Making), course-hosted scan, University of Arizona; text extracted with pdftotext from raw/S5.html (fetch.py saved PDF bytes only)",
+    "licence": "copyrighted: facts only, in our own words; a quote stays under 25 words with the source named"
+  },
+  {
+    "id": "S6",
+    "url": "https://Www.Gwern.net/doc/psychology/cognitive-bias/2002-chapman.pdf",
+    "title": "Incorporating the irrelevant: anchors in judgments of belief and value (Chapman & Johnson, 2002)",
+    "tier": 3,
+    "fetched": "2026-11-29",
+    "file": "source/S6.md",
+    "words": 9216,
+    "note": "Chapman & Johnson (2002), 'Incorporating the irrelevant: anchors in judgments of belief and value', in Heuristics and Biases (Cambridge University Press), doi 10.1017/CBO9780511808098.008; text extracted with pdftotext from raw/S6.html (fetch.py saved PDF bytes only)",
+    "licence": "copyrighted: facts only, in our own words; a quote stays under 25 words with the source named"
+  }
+]

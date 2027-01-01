@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- {{BRAND}} / {{IP_NAME}} episode. 9:16. Branding is LOCKED in ../style.css + ../ip.js (see ../STYLE.md).
+     Here you write only this episode's beats: headlines, cards, numbers, timings. No new colours, no new fonts. -->
+<html><head><meta charset="utf-8">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/DrawSVGPlugin.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<link rel="stylesheet" href="../style.css">
+<style>/* episode-only layout (positions and sizes). Colours via var(--...) only. */
+</style></head><body>
+<div id="stage">
+  <div id="grid"></div><div id="vign"></div>
+  <div id="tag"><i></i>{{TAG}}</div>
+
+  <!-- EPISODE BEATS: one .head per beat + its pieces -->
+  <div class="head" id="h1">TODO <em>hook</em></div>
+
+  <div id="cap"></div>
+  <div id="end"><div class="k">{{BRAND}}</div><div class="h">{{TAGLINE}}</div><img src="{{LOGO}}" alt="{{LOGO_ALT}}"><div class="u">{{URL}}</div></div>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script src="../ip.js"></script>
+<script>
+const LEN = [3.0];                                   // seconds of vo/l1.wav, vo/l2.wav, ... (from vo.py output)
+const { S, T, END, DUR } = IP.timing(LEN);
+const CAP = ['TODO caption|chunks per line'];        // one entry per VO line
+ready(() => {
+  gsap.set(['.head'], { autoAlpha: 0 });
+  // beat 1 (hook): something must already move at t=0
+  IP.headIn('#h1', T(1, 0));
+
+  IP.captions(CAP, S, LEN); IP.endcard(END); IP.finish(DUR);
+});
+</script></body></html>

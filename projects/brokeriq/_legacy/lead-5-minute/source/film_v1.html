@@ -1,0 +1,212 @@
+<!doctype html>
+<!-- BrokerIQ: Lead Aaya, Pehle 5 Minute. 9:16, 63.6 s. Kinetic type + countdown.
+     Facts: source/article.md (see source/script.md). Brand: mzzi.in (#0a0a0a, #1ed760, #ff6b6b, #f7f6f3). -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<style>
+  :root{--bg:#0a0a0a;--g:#1ed760;--r:#ff6b6b;--w:#f7f6f3;--mut:#7a7772;--ice:#94B8C8}
+  html,body,#stage{background:var(--bg)}
+  body{font-family:'Space Grotesk',sans-serif;color:var(--w)}
+  #glow{position:absolute;left:-200px;right:-200px;top:300px;height:1100px;background:radial-gradient(50% 50% at 50% 50%,rgba(30,215,96,.10),transparent 70%)}
+  #tag{position:absolute;top:236px;left:70px;font:700 26px 'JetBrains Mono';letter-spacing:4px;color:var(--g)}
+  #tag i{display:inline-block;width:14px;height:14px;background:var(--g);margin-right:14px;vertical-align:1px}
+  .head{position:absolute;left:70px;right:140px;top:290px;font:700 104px/1 'Space Grotesk';letter-spacing:-3px}
+  .head .sub{display:block;font:500 34px/1.3 'JetBrains Mono';letter-spacing:0;color:var(--mut);margin-top:22px}
+  .head em{font-style:normal;color:var(--g)} .head b{color:var(--r)}
+  .abs{position:absolute}
+  /* 1 notification */
+  #notif{left:90px;right:150px;top:640px;padding:30px 34px;border-radius:34px;background:#1b1b1b;border:2px solid #2a2a2a;display:flex;gap:26px;align-items:center}
+  #notif .ic{flex:0 0 92px;height:92px;border-radius:22px;background:var(--g);color:var(--bg);font:700 54px/92px 'Space Grotesk';text-align:center}
+  #notif .t1{font:700 40px 'Space Grotesk'} #notif .t2{font:500 30px 'JetBrains Mono';color:var(--mut);margin-top:6px}
+  #later{left:90px;right:150px;top:880px;font:700 64px/1.1 'Space Grotesk';color:var(--mut)}
+  #later s{text-decoration-color:var(--r);text-decoration-thickness:8px}
+  #x{left:90px;top:1080px;padding:14px 30px;background:var(--r);color:var(--bg);font:700 70px 'Space Grotesk';border-radius:14px;transform:rotate(-4deg)}
+  /* 2 portals */
+  .portal{left:90px;width:520px;padding:26px 34px;border-radius:24px;background:#161616;border:2px solid #2a2a2a;font:700 46px 'Space Grotesk'}
+  .portal small{display:block;font:500 26px 'JetBrains Mono';color:var(--mut);margin-top:6px}
+  #p1{top:620px} #p2{top:800px} #p3{top:980px}
+  #buyer{left:700px;top:820px;width:200px;height:200px;border-radius:50%;background:var(--w);color:var(--bg);font:700 34px/200px 'Space Grotesk';text-align:center}
+  .call{width:86px;height:86px;border-radius:50%;background:var(--r);color:var(--bg);font:700 40px/86px 'Space Grotesk';text-align:center}
+  #n35{left:90px;top:1180px;font:700 96px 'Space Grotesk';color:var(--r)}
+  /* 3 21x */
+  #x21{left:70px;top:560px;font:700 400px/1 'Space Grotesk';letter-spacing:-16px;color:var(--g)}
+  .vbar{bottom:560px;width:300px;border-radius:16px 16px 0 0;transform-origin:50% 100%}
+  #vb1{left:110px;height:520px;background:var(--g);bottom:650px;top:auto}
+  #vb2{left:560px;height:25px;background:#3a3a3a;bottom:650px;top:auto}
+  .vlab{top:1290px;width:300px;text-align:center;font:700 34px 'JetBrains Mono'}
+  #src{left:70px;top:1330px;font:500 26px 'JetBrains Mono';color:var(--mut)}
+  /* 4 78% */
+  #dots{left:90px;top:620px;width:520px;display:grid;grid-template-columns:repeat(10,1fr);gap:10px}
+  #dots i{display:block;height:42px;border-radius:50%;background:var(--g)}
+  #p78{left:90px;top:1200px;font:700 120px 'Space Grotesk';color:var(--ice)}
+  /* 5-6 timer + steps */
+  #timer{left:70px;top:560px;font:700 230px/1 'JetBrains Mono';letter-spacing:-8px}
+  .step{left:70px;right:140px;display:flex;gap:26px;align-items:center;font:700 52px 'Space Grotesk'}
+  .step .tm{flex:0 0 170px;font:700 40px 'JetBrains Mono';color:var(--g)}
+  #st1{top:860px} #st2{top:980px} #st3{top:1100px}
+  .bant{top:860px;width:186px;height:240px;border-radius:24px;background:#161616;border:2px solid #2a2a2a;text-align:center}
+  .bant b{display:block;font:700 120px/1.4 'Space Grotesk';color:var(--g)} .bant small{font:500 24px 'JetBrains Mono';color:var(--mut)}
+  #k1{left:70px} #k2{left:290px} #k3{left:510px} #k4{left:730px}
+  #visit{left:70px;top:1150px;padding:20px 34px;border-radius:18px;background:var(--g);color:var(--bg);font:700 64px 'Space Grotesk'}
+  /* 7 case */
+  .cmp{left:70px;right:140px;display:flex;align-items:baseline;gap:24px;font:700 120px/1 'Space Grotesk';letter-spacing:-3px}
+  .cmp .a{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--r);text-decoration-thickness:10px}
+  .cmp .ar{font-size:70px;color:var(--mut)} .cmp .b{color:var(--g)}
+  .cmp small{font:500 30px 'JetBrains Mono';color:var(--mut);letter-spacing:0;margin-left:8px}
+  .clab{left:70px;font:700 30px 'JetBrains Mono';letter-spacing:3px;color:var(--mut)}
+  #cl1{top:640px} #cm1{top:690px} #cl2{top:930px} #cm2{top:980px}
+  /* 8 final */
+  #fin{left:70px;right:140px;top:600px;font:700 150px/1 'Space Grotesk';letter-spacing:-5px}
+  #fin em{font-style:normal;color:var(--g)}
+  #cap{position:absolute;left:70px;right:140px;top:1392px;height:110px;text-align:center;z-index:20}
+  #cap .c{position:absolute;left:0;right:0;font:700 48px/1.15 'Space Grotesk'}
+  #cap .c span{background:var(--w);color:var(--bg);padding:4px 16px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  #end{position:absolute;inset:0;background:var(--bg);text-align:center;z-index:30}
+  #end .k{position:absolute;left:0;right:0;top:640px;font:700 30px 'JetBrains Mono';letter-spacing:6px;color:var(--g)}
+  #end .h{position:absolute;left:80px;right:80px;top:720px;font:700 88px/1.05 'Space Grotesk';letter-spacing:-2px}
+  #end img{position:absolute;left:50%;top:1060px;width:440px;margin-left:-220px;filter:invert(1)}
+  #end .u{position:absolute;left:0;right:0;top:1190px;font:500 38px 'JetBrains Mono';color:var(--mut)}
+</style></head><body>
+<div id="stage">
+  <div id="glow"></div>
+  <div id="tag"><i></i>BROKERIQ · LEAD MANAGEMENT</div>
+
+  <div class="head" id="h1">LEAD <em>AAYA.</em></div>
+  <div class="head" id="h2">EK BUYER,<br><b>3-5</b> BROKERS</div>
+  <div class="head" id="h3">5 MIN vs 30 MIN<span class="sub">MIT study, as quoted in the article</span></div>
+  <div class="head" id="h4">30 MIN BAAD</div>
+  <div class="head" id="h5">PEHLE <em>5 MINUTE</em></div>
+  <div class="head" id="h6">CALL PE <em>4</em> SAWAAL</div>
+  <div class="head" id="h7">GURGAON CASE<span class="sub">3 mahine baad</span></div>
+
+  <div class="abs" id="notif"><div class="ic">!</div><div><div class="t1">New Lead</div><div class="t2">2BHK · abhi abhi</div></div></div>
+  <div class="abs" id="later">“<s>Baad mein call karunga</s>”</div>
+  <div class="abs" id="x">YAHI GALTI</div>
+
+  <div class="abs portal" id="p1">MagicBricks<small>form bhara</small></div>
+  <div class="abs portal" id="p2">99acres<small>form bhara</small></div>
+  <div class="abs portal" id="p3">Housing.com<small>form bhara</small></div>
+  <div class="abs" id="buyer">BUYER</div>
+  <div class="abs call" id="q1" style="left:640px;top:700px">✆</div><div class="abs call" id="q2" style="left:880px;top:760px">✆</div>
+  <div class="abs call" id="q3" style="left:900px;top:1000px">✆</div><div class="abs call" id="q4" style="left:660px;top:1050px">✆</div>
+  <div class="abs call" id="q5" style="left:770px;top:640px">✆</div>
+  <div class="abs" id="n35">EK SAATH CALL</div>
+
+  <div class="abs" id="x21"><span id="n21">1</span>x</div>
+  <div class="abs vbar" id="vb1"></div><div class="abs vbar" id="vb2"></div>
+  <div class="abs vlab" id="vl1" style="left:110px;color:var(--g)">5 MIN</div><div class="abs vlab" id="vl2" style="left:560px;color:var(--mut)">30 MIN</div>
+  <div class="abs" id="src">conversion · 21 guna zyada</div>
+
+  <div class="abs" id="dots"></div>
+  <div class="abs" id="p78"><span id="n78">0</span>% COLD</div>
+
+  <div class="abs" id="timer">0:00</div>
+  <div class="abs step" id="st1"><span class="tm">0:30</span>WhatsApp auto-reply</div>
+  <div class="abs step" id="st2"><span class="tm">2:00</span>Lead details padho</div>
+  <div class="abs step" id="st3"><span class="tm">3:30</span>Call · 3 ring tak</div>
+  <div class="abs bant" id="k1"><b>B</b><small>BUDGET</small></div><div class="abs bant" id="k2"><b>A</b><small>AREA</small></div>
+  <div class="abs bant" id="k3"><b>N</b><small>NEED</small></div><div class="abs bant" id="k4"><b>T</b><small>TIMELINE</small></div>
+  <div class="abs" id="visit">✓ SITE VISIT FIX</div>
+
+  <div class="abs clab" id="cl1">RESPONSE TIME</div>
+  <div class="abs cmp" id="cm1"><span class="a">47</span><span class="ar">→</span><span class="b" id="m4">4</span><small>min</small></div>
+  <div class="abs clab" id="cl2">CONVERSION</div>
+  <div class="abs cmp" id="cm2"><span class="a">2.3%</span><span class="ar">→</span><span class="b"><span id="m11">2.3</span>%</span></div>
+
+  <div class="abs" id="fin">LEAD AAYA?<br><em>5 MINUTE.</em><br>BAS.</div>
+
+  <div id="cap"></div>
+  <div id="end"><div class="k">BROKERIQ</div><div class="h">Field ka gyaan.<br>Broker ki bhasha mein.</div>
+    <img src="assets/mzzi-logo.png" alt="MZZI Digital"><div class="u">mzzi.in/brokeriq</div></div>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script>
+const LEN=[6.57,9.49,7.94,4.36,9.46,8.20,8.86,3.42], S=[]; {let t=.3; LEN.forEach(d=>{S.push(+t.toFixed(2)); t+=d+.25;});}
+const T=(l,o=0)=>S[l-1]+o, END=T(8)+LEN[7]+.25, DUR=+(END+3).toFixed(2);
+window.__vo = S.map((t,i)=>({file:`vo/l${i+1}.wav`,t}));
+const CAP=[
+ 'Lead aaya.|Aap sochte ho,|baad mein call karunga.|Yahi galti deal le jaati hai.',
+ 'Buyer MagicBricks,|99acres aur Housing.com,|teenon pe form bharta hai.|Teen se paanch brokers|ek saath call karte hain.',
+ 'MIT ki ek study ke mutabik,|5 minute mein jawab dene wale ka|conversion, 30 minute wale se|21 guna zyada hota hai.',
+ 'Aur 78% leads|30 minute baad|thande pad jaate hain.',
+ 'Plan simple hai.|30 second mein|WhatsApp auto-reply.|2 minute tak lead ki details padho.|Phir call, 3 ring tak ruko.',
+ 'Call pe chaar sawaal.|Budget, area, need, timeline.|Goal sirf ek.|Site visit fix karna.',
+ 'Gurgaon ke ek broker ne|response time 47 minute se|4 minute kiya.|Conversion 2.3 se|11.7 percent.',
+ 'Lead aaya?|Paanch minute.|Bas.'];
+
+ready(() => {
+  const dots=$('#dots'); for(let i=0;i<100;i++){const d=document.createElement('i'); dots.appendChild(d);}
+  const ALL=['.head','#notif','#later','#x','.portal','#buyer','.call','#n35','#x21','.vbar','.vlab','#src','#dots','#p78','#timer','.step','.bant','#visit','.clab','.cmp','#fin','#end','#tag'];
+  gsap.set(ALL,{autoAlpha:0}); gsap.set('.vbar',{scaleY:0}); gsap.set('#later s',{textDecorationColor:'rgba(255,107,107,0)'});
+  tl.to('#glow',{y:-120,duration:DUR,ease:'none'},0); tl.to('#tag',{autoAlpha:1,duration:.4},.1);
+  const hin=(h,t)=>tl.fromTo(h,{y:50,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:'emph',immediateRender:false},t);
+  const out=(h,t)=>tl.to(h,{y:-40,autoAlpha:0,duration:.25,ease:'exit'},t);
+  const show=(s,t,d=.4)=>tl.fromTo(s,{autoAlpha:0},{autoAlpha:1,duration:d,immediateRender:false},t);
+  const pop=(s,t)=>tl.fromTo(s,{scale:.4,autoAlpha:0},{scale:1,autoAlpha:1,duration:.4,ease:'back.out(2.2)',immediateRender:false},t);
+  const slideIn=(s,t)=>tl.fromTo(s,{x:-80,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,ease:'emph',immediateRender:false},t);
+
+  // 1 HOOK
+  hin('#h1',T(1,0)); tl.fromTo('#notif',{y:-260,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,ease:'back.out(1.6)',immediateRender:false},T(1,.05)); sfx(T(1,.05),'notif',.7);
+  slideIn('#later',T(1,1.3)); sfx(T(1,1.3),'whoosh',.3);
+  tl.fromTo('#later s',{textDecorationColor:'rgba(255,107,107,0)'},{textDecorationColor:'rgba(255,107,107,1)',duration:.2,immediateRender:false},T(1,4.4));
+  tl.fromTo('#x',{scale:2.2,autoAlpha:0},{scale:1,autoAlpha:1,duration:.25,ease:'power4.in',immediateRender:false},T(1,5.0)); sfx(T(1,5.25),'thud',.8); shake('#stage',T(1,5.3),8,3);
+
+  // 2 PORTALS + 3-5 BROKERS
+  out(['#h1','#notif','#later','#x'],T(2,-.2)); hin('#h2',T(2,0));
+  slideIn('#p1',T(2,.3)); sfx(T(2,.3),'pop',.4); slideIn('#p2',T(2,1.2)); sfx(T(2,1.2),'pop',.4); slideIn('#p3',T(2,2.8)); sfx(T(2,2.8),'pop',.4);
+  pop('#buyer',T(2,3.4));
+  ['#q1','#q2','#q3','#q4','#q5'].forEach((q,i)=>{pop(q,T(2,5.4+i*.28)); sfx(T(2,5.4+i*.28),'ping',.35);});
+  tl.to('.call',{scale:1.15,duration:.18,yoyo:true,repeat:7,ease:'sine.inOut'},T(2,7)); show('#n35',T(2,6.6));
+
+  // 3 21x
+  out(['#h2','.portal','#buyer','.call','#n35'],T(3,-.2)); hin('#h3',T(3,0));
+  show(['#vb1','#vb2','#vl1','#vl2'],T(3,1.5),.3); tl.to('#vb1',{scaleY:1,duration:1,ease:'emph'},T(3,1.7)); tl.to('#vb2',{scaleY:1,duration:.6},T(3,4.4));
+  sfx(T(3,1.7),'riser',.3);
+  tl.to(['#vb1','#vb2','#vl1','#vl2'],{autoAlpha:0,duration:.3},T(3,5.6));
+  show('#x21',T(3,5.7),.2); counter($('#n21'),1,21,T(3,5.8),.9,x=>Math.round(x)); sfx(T(3,6.08),'boom',.6); show('#src',T(3,6.3));
+
+  // 4 78% COLD
+  out(['#h3','#x21','#src'],T(4,-.2)); hin('#h4',T(4,0)); show('#dots',T(4,0),.3);
+  tl.to('#dots i:nth-child(-n+78)',{backgroundColor:'#2c3a40',duration:.25,stagger:{each:.025,from:'random'}},T(4,.3));
+  show('#p78',T(4,.1)); counter($('#n78'),0,78,T(4,.12),1.8,x=>Math.round(x)); sfx(T(4,.12),'tick',.4); sfx(T(4,2.2),'shimmer',.35);
+
+  // 5 TIMER + STEPS (timer keyed to the spoken times: 0:30, 2:00, 3:30, 5:00)
+  out(['#h4','#dots','#p78'],T(5,-.2)); hin('#h5',T(5,0)); show('#timer',T(5,.2));
+  const clock={s:0}, fmt=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  const K=[[T(5,.4),0],[T(5,1.92),30],[T(5,5.02),120],[T(5,7.8),210],[T(6,6.16),300]];
+  for(let i=1;i<K.length;i++) tl.to(clock,{s:K[i][1],duration:K[i][0]-K[i-1][0],ease:'none',onUpdate:()=>$('#timer').textContent=fmt(clock.s)},K[i-1][0]);
+  slideIn('#st1',T(5,1.92)); sfx(T(5,1.92),'notif',.4); slideIn('#st2',T(5,5.02)); sfx(T(5,5.02),'type',.35); slideIn('#st3',T(5,7.8)); sfx(T(5,7.8),'ping',.4);
+
+  // 6 BANT -> SITE VISIT
+  out(['#h5','.step'],T(6,-.2)); hin('#h6',T(6,0));
+  [['#k1',1.34],['#k2',2.24],['#k3',2.68],['#k4',3.22]].forEach(([k,o])=>{pop(k,T(6,o)); sfx(T(6,o),'pop',.4);});
+  pop('#visit',T(6,6.16)); sfx(T(6,6.16),'ding',.6); tl.to('#timer',{color:'#1ed760',duration:.2},T(6,6.16));
+
+  // 7 GURGAON CASE
+  out(['#h6','.bant','#visit','#timer'],T(7,-.2)); hin('#h7',T(7,0));
+  show(['#cl1','#cm1'],T(7,2.2),.3); counter($('#m4'),47,4,T(7,3.4),.8,x=>Math.round(x)); sfx(T(7,3.72),'thud',.6);
+  show(['#cl2','#cm2'],T(7,5.4),.3); counter($('#m11'),2.3,11.7,T(7,6.9),1,x=>x.toFixed(1)); sfx(T(7,7.6),'ding',.6);
+
+  // 8 FINAL LINE
+  out(['#h7','.clab','.cmp'],T(8,-.2));
+  tl.fromTo('#fin',{scale:1.15,autoAlpha:0},{scale:1,autoAlpha:1,duration:.35,ease:'emph',immediateRender:false},T(8,0)); sfx(T(8,.5),'boom',.6);
+
+  // END CARD
+  show('#end',END,.35); sfx(END,'whoosh',.4);
+  tl.fromTo('#end .h',{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,immediateRender:false},END+.2);
+  tl.fromTo('#end img, #end .u',{y:30,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,stagger:.12,immediateRender:false},END+.6); sfx(END+.6,'shimmer',.4);
+
+  // CAPTIONS (phrase chunks by text length)
+  const cap=$('#cap');
+  CAP.forEach((line,li)=>{ const parts=line.split('|'), tot=parts.join('').length; let t=S[li];
+    parts.forEach(p=>{ const d=LEN[li]*p.length/tot; const el=document.createElement('div'); el.className='c'; el.innerHTML=`<span>${p}</span>`; cap.appendChild(el);
+      gsap.set(el,{autoAlpha:0}); tl.fromTo(el,{y:16,autoAlpha:0},{y:0,autoAlpha:1,duration:.12,immediateRender:false},t);
+      tl.to(el,{autoAlpha:0,duration:.08},t+d-.04); t+=d; }); });
+  tl.to({}, {duration:.01}, DUR);
+});
+</script></body></html>

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Run the UGC Lab CLI with the project venv.
+exec "$(dirname "$0")/.venv/bin/python" "$(dirname "$0")/scripts/ugc.py" "$@"

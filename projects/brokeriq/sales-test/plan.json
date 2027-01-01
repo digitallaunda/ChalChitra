@@ -1,0 +1,26 @@
+{
+  "_about": "Content plan of this IP (skill content-plan). Topics are added with plan.py add.",
+  "pillars": [
+    "Price and objections",
+    "Lead follow-up",
+    "Site visit"
+  ],
+  "cta": {
+    "type": "question",
+    "keyword": "",
+    "asset": "none"
+  },
+  "min_refs": 15,
+  "topics": [
+    {
+      "n": 1,
+      "slug": "price-anchoring",
+      "title": "Price anchoring: pehle mehenga flat dikhao",
+      "pillar": "Price and objections",
+      "question": "Client bolta hai price zyada hai, kya jawab dun?",
+      "source": "https://mzzi.in/brokeriq/price-anchoring-ka-jaadu/",
+      "added": "2026-11-30"
+    }
+  ],
+  "refs": []
+}

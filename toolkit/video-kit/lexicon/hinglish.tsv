@@ -1,0 +1,18 @@
+# Pronunciation lexicon for edge-tts (custom SSML/<phoneme> is blocked, so we respell).
+# Format: written<TAB>spoken. Whole-word, case-sensitive, applied before synthesis (tools/vo_prep.py).
+# Add a line whenever words.sh/vo_check shows a word heard wrong. Source of each fix in the comment.
+plus	प्लस	# carpet l4: Madhur said "Lass"
+BHK	बी एच के	# carpet l6: "three BHK" heard as "13BHK"
+2BHK	टू बी एच के
+3BHK	थ्री बी एच के
+RERA	रेरा
+sq ft	square feet
+Sub-Registrar	सब रजिस्ट्रार
+MagicBricks	मैजिक ब्रिक्स
+99acres	ninety nine acres
+Housing.com	housing dot com
+WhatsApp	व्हाट्सऐप
+MIT	एम आई टी
+Built-up	बिल्ट अप	# carpet l4: heard "बिल्टप"
+built-up	बिल्ट अप
+flat	फ़्लैट	# carpet l6: heard "फ्लाइ"

@@ -1,0 +1,28 @@
+{
+  "_about": "Project compliance rules (script.py and qa.py enforce them). Edit with the user.",
+  "disclaimers": {
+    "legal": "सामान्य जानकारी. कानूनी सलाह नहीं.",
+    "finance": "सामान्य जानकारी. निवेश सलाह नहीं.",
+    "market": "Rates बदलते रहते हैं. Date देखें."
+  },
+  "banned": [
+    "guaranteed",
+    "guarantee",
+    "गारंटी",
+    "pakka profit",
+    "पक्का मुनाफ़ा",
+    "assured return",
+    "risk-free",
+    "risk free",
+    "no risk",
+    "100% safe",
+    "double ho jayega",
+    "दुगना"
+  ],
+  "sensitive": [
+    "religion",
+    "caste",
+    "politics",
+    "named builder with a negative claim (needs the user's explicit OK)"
+  ]
+}

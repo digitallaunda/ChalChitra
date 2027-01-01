@@ -1,0 +1,47 @@
+# Pipeline-wide defaults. A project's brief.yaml overrides any of these.
+
+output:
+  width: 1080
+  height: 1920
+  fps: 30
+  video_codec: libx264
+  crf: 18
+  preset: medium
+  audio_codec: aac
+  audio_bitrate: 192k
+  loudness_lufs: -14        # social-platform target
+  true_peak_db: -1.5
+
+# Safe zones for 9:16 social UIs (TikTok / Reels / Shorts), in pixels at 1080x1920.
+# Captions, logos and CTAs must stay inside these margins.
+safe_zone:
+  top: 220
+  bottom: 420
+  left: 60
+  right: 140
+
+captions:
+  font_candidates:
+    - /System/Library/Fonts/Supplemental/Arial Bold.ttf
+    - /Library/Fonts/Arial Bold.ttf
+    - /System/Library/Fonts/Helvetica.ttc
+  size: 64
+  max_words_per_card: 4
+  fill: "#FFFFFF"
+  stroke: "#000000"
+  stroke_width: 6
+  highlight: "#FFE14D"
+  y_center: 1250            # inside the safe zone, above the bottom UI
+
+disclosure:
+  # Shown on screen whenever a synthetic (AI-generated) person appears.
+  synthetic_creator_label: "AI-generated presenter"
+  position: top_left
+  size: 34
+
+budget:
+  ceiling_gbp: 0            # zero-spend by default; paid providers stay disabled
+  stop_if_cost_unknown: true
+
+tts:
+  default_engine: edge      # see config/providers.yaml for engines and caveats

@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- STARTER FILM (9:16, 1080x1920). Copy of templates/film.html.
+     Replace every TODO with real brand assets and VERIFIED facts. Keep one paused GSAP
+     timeline; render.mjs drives it frame by frame via window.__seek. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Libre+Baskerville:wght@700&display=block" rel="stylesheet">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<style>
+  :root{--brand:#FAE31E;--ink:#0E1420;--accent:#00006e}   /* TODO brand colours */
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+  body{font-family:Poppins,sans-serif;color:#fff}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  .scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+  #s1{z-index:1} #s2{z-index:2} #s3{z-index:3} #end{z-index:4}   /* later scenes on top */
+  #fx{position:absolute;inset:0;z-index:50;pointer-events:none}
+  .hook{position:absolute;left:60px;right:140px;top:300px}
+  .hook .ln{display:inline-block;background:#fff;color:var(--ink);font:800 78px/1.1 Poppins;padding:6px 22px;border-radius:14px;margin:6px 0}
+  .big{position:absolute;left:60px;right:140px;font:800 96px/1.02 Poppins;letter-spacing:-2px}
+  .mask{display:block;overflow:hidden;padding:.04em 0 .2em;margin-bottom:-.16em}
+  #s1{background:radial-gradient(90% 60% at 50% 40%,#16205e,#05081f 70%)}
+  #s2{background:var(--brand);color:var(--ink)}
+  #s3{background:#fff;color:var(--ink)}
+  #end{background:var(--brand);color:var(--ink);text-align:center}
+  #end img{width:640px;margin-top:420px}
+  #end .endcta{font:800 72px/1.1 Poppins;margin-top:120px}
+  #end .endsub{font:600 44px Poppins;margin-top:30px}
+</style></head><body>
+<div id="stage">
+  <section class="scene" id="s1"><div class="hook" id="hook">
+    <span class="ln">TODO hook line one</span><br><span class="ln">TODO line two?</span></div></section>
+  <section class="scene" id="s2"><div class="big" id="t2" style="top:760px">TODO benefit from verified facts</div></section>
+  <section class="scene" id="s3"><div class="big" id="t3" style="top:760px">TODO proof / price</div></section>
+  <section class="scene" id="end"><img src="assets/logo.png" alt="">   <!-- TODO real logo file -->
+    <div class="endcta">TODO call to action</div><div class="endsub">TODO website · phone</div></section>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script>
+ready(() => {
+  // Show scenes with fromTo + immediateRender:false (from() on hidden elements captures 0).
+  tl.set('#s1', { autoAlpha: 1 }, 0);
+  popHook('#hook', 0.25);
+  bokehLayer(0, 4.2);
+  whip(4.0, '#s1', '#s2');           rise('#t2', 4.3);
+  whip(8.5, '#s2', '#s3');           rise('#t3', 8.8);
+  tl.set('#end', { autoAlpha: 1 }, 13.0)
+    .fromTo('#end img', { scale: .6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .6, ease: 'back.out(1.8)', immediateRender: false }, 13.05)
+    .fromTo('#end .endcta, #end .endsub', { y: 60, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .5, stagger: .12, immediateRender: false }, 13.4);
+  sfx(13.0, 'boom', .5); sfx(13.45, 'ding', .35);
+  tl.to({}, { duration: .01 }, 16);   // pad timeline to the film length (DUR)
+});
+</script></body></html>

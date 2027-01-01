@@ -1,0 +1,9 @@
+# agreement-vs-sale-deed VO v3 (vo.py hindi).
+Token दे दिया, agreement sign हो गया. तो flat आपका हो गया? || नहीं.
+Agreement to Sell सिर्फ़ एक promise है. मैं बेचूँगा, इन शर्तों पे. Ownership अभी transfer नहीं होती.
+Sale Deed असली transfer है. Register होने के बाद ही buyer legal owner बनता है.
+Sale Deed का registration law से ज़रूरी है. Sub-Registrar office में, दो witnesses के साथ.
+Agreement register करना हमेशा ज़रूरी नहीं, पर करवाओ. वरना seller property किसी और को भी बेच सकता है.
+आम तौर पे agreement से deed तक लगभग ninety दिन लगते हैं.
+Client को एक line में समझाओ. Agreement मतलब, मैं बेचने का promise करता हूँ. Sale Deed मतलब, लो, अब तुम्हारा हुआ.
+और documents हमेशा lawyer से बनवाओ.

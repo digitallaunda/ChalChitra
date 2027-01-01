@@ -1,0 +1,10 @@
+# carpet-area VO v3 (vo.py hindi). One beat per line. " || " = pause before a figure.
+बिल्डर बोलता है twelve hundred square feet. पर असली जगह? || सिर्फ़ seven eighty.
+क्योंकि फ़्लैट के तीन size होते हैं.
+Carpet area. दीवारों के अंदर का floor, जहाँ आप चलते हो.
+Built-up. Carpet, plus दीवारों की मोटाई, plus balcony.
+Super built-up. ऊपर से lobby, lift और सीढ़ियों का हिस्सा. सबसे बड़ा number, इसलिए builder का favourite.
+मान लो एक three BHK flat. Super built-up twelve hundred, built-up लगभग nine sixty, carpet लगभग seven eighty. || यानी सिर्फ़ sixty five percent.
+Rate five thousand per square foot, total sixty लाख. पर असली जगह पे rate पड़ता है || seven thousand six hundred ninety two.
+Twenty sixteen के RERA के बाद, price carpet area पे बताना ज़रूरी है.
+तो हर flat को carpet area के rate पे compare करो. Loading thirty five percent से ज़्यादा हो, तो builder से सवाल पूछो.

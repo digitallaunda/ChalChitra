@@ -1,0 +1,193 @@
+<!doctype html>
+<!-- BrokerIQ: Agreement To Sell vs Sale Deed. 9:16, 54.4 s. Paper-collage test (KB 13), all pieces self-made in CSS/SVG.
+     Facts: source/article.md (see source/script.md). Motion stepped to 12 fps like the KB "finish layer". -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Special+Elite&family=Space+Grotesk:wght@500;700&display=block" rel="stylesheet">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/DrawSVGPlugin.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<style>
+  :root{--paper:#ece2cc;--card:#f8f2e4;--ink:#1b1a17;--red:#d9412f;--mut:#6f6656;--hl:#f6d84a}
+  html,body,#stage{background:var(--paper)}
+  body{font-family:'Space Grotesk',sans-serif;color:var(--ink)}
+  #fiber{position:absolute;inset:0;opacity:.55;mix-blend-mode:multiply}
+  #grain{position:absolute;inset:-40px;opacity:.13;will-change:transform;mix-blend-mode:multiply;z-index:40;pointer-events:none}
+  .abs{position:absolute}
+  #tag{top:236px;left:70px;font:400 28px 'Special Elite';letter-spacing:3px;color:var(--red)}
+  .head{left:70px;right:140px;top:280px;font:400 112px/1 'DM Serif Display';letter-spacing:-1px}
+  .head .hl{position:relative;display:inline-block;z-index:0}
+  .head .hl::before{content:'';position:absolute;left:-8px;right:-8px;top:46%;height:44%;background:var(--hl);z-index:-1;transform:skewX(-6deg);mix-blend-mode:multiply}
+  .head .sub{display:block;font:400 34px/1.3 'Special Elite';color:var(--mut);margin-top:18px}
+  .sh{filter:drop-shadow(10px 16px 0 rgba(27,26,23,.16)) drop-shadow(0 4px 10px rgba(27,26,23,.18))}
+  .torn{background:var(--card)}
+  .doc{width:560px;height:700px;padding:56px 50px}
+  .doc h3{font:400 54px/1.05 'DM Serif Display';margin-bottom:26px}
+  .doc .ln{height:12px;background:#cfc5b0;margin:18px 0;border-radius:6px}
+  .doc .eq{margin-top:34px;font:400 40px 'Special Elite'}
+  .doc .eq b{font-weight:400;position:relative;z-index:0}
+  .doc .eq b::before{content:'';position:absolute;left:-6px;right:-6px;top:40%;height:52%;background:var(--hl);z-index:-1;mix-blend-mode:multiply;transform-origin:left;transform:scaleX(var(--s,0))}
+  .tape{position:absolute;width:170px;height:54px;background:rgba(240,228,190,.75);top:-22px;left:50%;margin-left:-85px;transform:rotate(-4deg);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+  .stamp{font:700 84px/1 'Space Grotesk';color:var(--red);border:10px solid var(--red);padding:14px 30px;border-radius:14px;letter-spacing:4px;mix-blend-mode:multiply;opacity:.92}
+  .note{font:400 44px/1.25 'Special Elite'}
+  #cap{position:absolute;left:70px;right:140px;top:1392px;height:110px;text-align:center;z-index:45}
+  #cap .c{position:absolute;left:0;right:0;font:700 48px/1.15 'Space Grotesk'}
+  #cap .c span{background:var(--ink);color:var(--card);padding:4px 16px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  #end{position:absolute;inset:0;background:var(--paper);text-align:center;z-index:39}
+  #end .k{position:absolute;left:0;right:0;top:640px;font:400 32px 'Special Elite';letter-spacing:6px;color:var(--red)}
+  #end .h{position:absolute;left:80px;right:80px;top:720px;font:400 96px/1.02 'DM Serif Display'}
+  #end img{position:absolute;left:50%;top:1080px;width:440px;margin-left:-220px}
+  #end .u{position:absolute;left:0;right:0;top:1200px;font:400 38px 'Special Elite';color:var(--mut)}
+</style></head><body>
+<div id="stage">
+  <svg id="fiber" width="1080" height="1920"><filter id="f1"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .48  0 0 0 0 .36  0 0 0 .55 0"/></filter><rect width="1080" height="1920" filter="url(#f1)"/></svg>
+  <div class="abs" id="tag">BROKERIQ · LEGAL &amp; RERA</div>
+
+  <div class="abs head" id="h1">Flat <span class="hl">aapka?</span></div>
+  <div class="abs head" id="h2"><span class="hl">Agreement</span><br>to Sell<span class="sub">ek promise</span></div>
+  <div class="abs head" id="h3"><span class="hl">Sale Deed</span><span class="sub">asli transfer</span></div>
+  <div class="abs head" id="h4">Registration<br><span class="hl">zaroori</span></div>
+  <div class="abs head" id="h5">Agreement bhi<br><span class="hl">register</span> karwao</div>
+  <div class="abs head" id="h6">Lagbhag <span class="hl">90 din</span><span class="sub">agreement → deed</span></div>
+  <div class="abs head" id="h7">Ek line mein<br><span class="hl">samjhao</span></div>
+  <div class="abs head" id="h8">Lawyer se<br><span class="hl">banwao</span></div>
+
+  <!-- 1 key + signed agreement -->
+  <div class="abs sh" id="keyW" style="left:560px;top:640px"><svg width="380" height="380" viewBox="0 0 380 380" id="keyS"><g fill="none" stroke="#1b1a17" stroke-width="26" stroke-linecap="round"><circle cx="120" cy="120" r="70"/><path d="M170 170 L330 330 M270 270 L300 240 M305 305 L335 275"/></g><circle cx="120" cy="120" r="24" fill="#d9412f"/></svg></div>
+  <div class="abs sh" id="docA0W" style="left:90px;top:640px;transform:rotate(-5deg)"><div class="torn doc" id="docA0" style="width:430px;height:540px"><h3>Agreement</h3><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div>
+    <svg width="300" height="110" style="margin-top:30px"><path class="sig" id="sig0" d="M10 70 C40 10 60 100 90 50 S140 30 160 70 S210 20 240 60 L290 40" fill="none" stroke="#1b1a17" stroke-width="5"/></svg></div><div class="tape"></div></div>
+  <div class="abs stamp" id="nahi" style="left:420px;top:1010px;transform:rotate(-9deg)">NAHI</div>
+
+  <!-- 2-3 two documents -->
+  <div class="abs sh" id="docAW" style="left:60px;top:600px;transform:rotate(-3deg)"><div class="torn doc" id="docA"><h3>Agreement<br>to Sell</h3><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div>
+    <div class="eq">= <b id="pA">PROMISE</b></div><div class="note" id="nA" style="font-size:32px;margin-top:20px;color:#6f6656">"main bechunga,<br>in sharton pe"</div>
+    <div class="note" id="oA" style="font-size:32px;margin-top:20px;color:#d9412f">ownership: abhi nahi</div></div><div class="tape"></div></div>
+  <div class="abs sh" id="docBW" style="left:470px;top:690px;transform:rotate(4deg)"><div class="torn doc" id="docB"><h3>Sale<br>Deed</h3><div class="ln"></div><div class="ln" style="width:75%"></div><div class="ln"></div>
+    <div class="eq">= <b id="pB">OWNER</b></div></div><div class="tape" style="transform:rotate(5deg)"></div></div>
+  <div class="abs" id="seal" style="left:770px;top:1150px"><svg width="200" height="200"><circle cx="100" cy="100" r="86" fill="#d9412f"/><circle cx="100" cy="100" r="64" fill="none" stroke="#f8f2e4" stroke-width="5" stroke-dasharray="6 8"/><text x="100" y="112" text-anchor="middle" font-family="Special Elite" font-size="34" fill="#f8f2e4">REGD.</text></svg></div>
+
+  <!-- 4 sub-registrar + witnesses -->
+  <div class="abs sh" id="regW" style="left:90px;top:640px;transform:rotate(-2deg)"><div class="torn" id="reg" style="width:820px;height:640px;padding:54px 56px">
+    <div style="font:400 58px 'DM Serif Display'">Sub-Registrar Office</div><div style="font:400 34px 'Special Elite';color:#6f6656;margin-top:8px">Sale Deed · registration mandatory</div>
+    <div style="display:flex;gap:60px;margin-top:80px">
+      <div><svg width="320" height="140"><path class="sig" id="w1" d="M10 90 C50 20 70 120 110 60 S170 40 190 90 S250 30 300 70" fill="none" stroke="#1b1a17" stroke-width="6"/></svg><div class="note" style="font-size:32px;border-top:3px solid #1b1a17;padding-top:10px">Witness 1</div></div>
+      <div><svg width="320" height="140"><path class="sig" id="w2" d="M10 60 C40 110 80 10 120 80 S180 100 210 40 S270 90 300 50" fill="none" stroke="#1b1a17" stroke-width="6"/></svg><div class="note" style="font-size:32px;border-top:3px solid #1b1a17;padding-top:10px">Witness 2</div></div>
+    </div></div><div class="tape"></div></div>
+
+  <!-- 5 second buyer sneaks in -->
+  <div class="abs" id="b1" style="left:110px;top:690px"><svg width="300" height="420"><defs><pattern id="ht" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4.2" fill="#1b1a17"/></pattern></defs><circle cx="150" cy="110" r="80" fill="url(#ht)"/><path d="M20 420 C20 270 80 220 150 220 S280 270 280 420Z" fill="url(#ht)"/></svg><div class="note" style="text-align:center;font-size:36px">Buyer 1</div></div>
+  <div class="abs" id="b2" style="left:620px;top:690px"><svg width="300" height="420"><circle cx="150" cy="110" r="80" fill="url(#ht)"/><path d="M20 420 C20 270 80 220 150 220 S280 270 280 420Z" fill="url(#ht)"/></svg><div class="note" style="text-align:center;font-size:36px">Buyer 2?</div></div>
+  <svg class="abs" id="cross" style="left:600px;top:690px" width="340" height="480"><path id="cx1" d="M20 20 L320 460" stroke="#d9412f" stroke-width="22" stroke-linecap="round"/><path id="cx2" d="M320 20 L20 460" stroke="#d9412f" stroke-width="22" stroke-linecap="round"/></svg>
+  <div class="abs stamp" id="regd" style="left:150px;top:1235px;font-size:56px;transform:rotate(-4deg)">REGISTER KARWAO</div>
+
+  <!-- 6 calendar -->
+  <div class="abs sh" id="calW" style="left:290px;top:650px;transform:rotate(3deg)"><div class="torn" id="cal" style="width:500px;height:560px;text-align:center">
+    <div style="height:120px;background:#d9412f;color:#f8f2e4;font:400 48px/120px 'Special Elite'">DIN</div>
+    <div id="calN" style="font:400 260px/380px 'DM Serif Display'">1</div></div><div class="tape"></div></div>
+
+  <!-- 7 two lines -->
+  <div class="abs sh" id="q1W" style="left:70px;top:640px;transform:rotate(-2deg)"><div class="torn" id="q1" style="width:860px;padding:44px 50px"><div style="font:400 54px 'DM Serif Display'">Agreement =</div><div class="note" style="margin-top:12px">"Main bechne ka promise karta hoon."</div></div></div>
+  <div class="abs sh" id="q2W" style="left:150px;top:960px;transform:rotate(2deg)"><div class="torn" id="q2" style="width:820px;padding:44px 50px"><div style="font:400 54px 'DM Serif Display'">Sale Deed =</div><div class="note" style="margin-top:12px">"Lo, ab tumhara hua."</div></div></div>
+
+  <!-- 8 lawyer stamp -->
+  <div class="abs stamp" id="law" style="left:160px;top:760px;font-size:76px;transform:rotate(-6deg);text-align:center">LAWYER<br>SE BANWAO</div>
+  <div class="abs note" id="disc" style="left:90px;right:160px;top:1130px;font-size:30px;color:#6f6656;text-align:center">Educational. Specific legal advice ke liye lawyer consult karo.</div>
+
+  <svg id="grain" width="1160" height="2000"><filter id="g"><feTurbulence id="gt" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0"/></filter><rect width="1160" height="2000" filter="url(#g)"/></svg>
+  <div id="cap"></div>
+  <div id="end"><div class="k">BROKERIQ</div><div class="h">Field ka gyaan.<br>Broker ki bhasha mein.</div>
+    <img src="assets/mzzi-logo.png" alt="MZZI Digital"><div class="u">mzzi.in/brokeriq</div></div>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script>
+gsap.registerPlugin(DrawSVGPlugin);
+const LEN=[5.76,7.47,6.48,6.96,7.40,3.75,9.03,2.18], S=[]; {let t=.3; LEN.forEach(d=>{S.push(+t.toFixed(2)); t+=d+.25;});}
+const T=(l,o=0)=>S[l-1]+o, END=T(8)+LEN[7]+.25, DUR=+(END+3).toFixed(2);
+window.__vo = S.map((t,i)=>({file:`vo/l${i+1}.wav`,t}));
+const CAP=[
+ 'Token de diya,|agreement sign ho gaya.|Toh flat aapka ho gaya?|Nahi.',
+ 'Agreement to Sell|sirf ek promise hai.|Main bechunga, in sharton pe.|Ownership abhi transfer nahi hoti.',
+ 'Sale Deed asli transfer hai.|Register hone ke baad hi|buyer legal owner banta hai.',
+ 'Sale Deed ka registration|law se zaroori hai.|Sub-Registrar office mein,|do witnesses ke saath.',
+ 'Agreement register karna|hamesha zaroori nahi,|par karwao.|Warna seller property|kisi aur ko bhi bech sakta hai.',
+ 'Aam taur pe agreement se deed tak|lagbhag 90 din lagte hain.',
+ 'Client ko ek line mein samjhao.|Agreement matlab,|main bechne ka promise karta hoon.|Sale Deed matlab,|lo, ab tumhara hua.',
+ 'Aur documents hamesha|lawyer se banwao.'];
+
+// torn-paper edge: jagged polygon clip-path, seeded so every render is identical
+function torn(el,seed,amp=1.1){const R=rng(seed),p=[],n=26,j=()=>(R()*amp).toFixed(2);
+  for(let i=0;i<=n;i++)p.push(`${(i/n*100).toFixed(2)}% ${j()}%`); for(let i=0;i<=n;i++)p.push(`${100-+j()}% ${(i/n*100).toFixed(2)}%`);
+  for(let i=n;i>=0;i--)p.push(`${(i/n*100).toFixed(2)}% ${100-+j()}%`); for(let i=n;i>=0;i--)p.push(`${j()}% ${(i/n*100).toFixed(2)}%`);
+  el.style.clipPath=`polygon(${p.join(',')})`;}
+
+ready(() => {
+  $$('.torn').forEach((e,i)=>torn(e,11+i*7));
+  const ALL=['.head','#keyW','#docA0W','#nahi','#docAW','#docBW','#seal','#regW','#b1','#b2','#cross','#regd','#calW','#q1W','#q2W','#law','#disc','#end','#tag','#nA','#oA'];
+  gsap.set(ALL,{autoAlpha:0}); gsap.set('.sig,#cx1,#cx2',{drawSVG:'0%'}); gsap.set(['#pA','#pB'],{'--s':0});
+  tl.to('#tag',{autoAlpha:1,duration:.3},.1);
+  const hin=(h,t)=>tl.fromTo(h,{y:40,rotation:-2,autoAlpha:0},{y:0,rotation:0,autoAlpha:1,duration:.4,ease:'back.out(1.6)',immediateRender:false},t);
+  const out=(h,t)=>tl.to(h,{y:-30,autoAlpha:0,duration:.2,ease:'exit'},t);
+  const drop=(s,t,r=0)=>tl.fromTo(s,{y:-120,scale:1.12,autoAlpha:0},{y:0,scale:1,autoAlpha:1,duration:.4,ease:'back.out(1.4)',immediateRender:false},t);
+  const slam=(s,t)=>{tl.fromTo(s,{scale:2.3,autoAlpha:0},{scale:1,autoAlpha:.92,duration:.22,ease:'power4.in',immediateRender:false},t); sfx(t+.22,'thud',.8); shake('#stage',t+.24,7,3);};
+  const swipe=(s,t)=>tl.to(s,{'--s':1,duration:.35,ease:'power2.out'},t);
+  const drift=(s,t0,t1,a=6)=>tl.to(s,{y:`+=${a}`,rotation:`+=${a/6}`,duration:t1-t0,ease:'sine.inOut'},t0);
+
+  // 1 HOOK
+  hin('#h1',T(1,0)); drop('#docA0W',T(1,.1)); sfx(T(1,.1),'flap',.5);
+  tl.to('#sig0',{drawSVG:'100%',duration:.7,ease:'power1.inOut'},T(1,.9)); sfx(T(1,.9),'type',.3);
+  drop('#keyW',T(1,2.6)); sfx(T(1,2.6),'flap',.4); drift('#keyW',T(1,3),T(1,5.7),10);
+  slam('#nahi',T(1,4.7));
+
+  // 2 AGREEMENT = PROMISE
+  out(['#h1','#docA0W','#keyW','#nahi'],T(2,-.2)); hin('#h2',T(2,0)); drop('#docAW',T(2,.1)); sfx(T(2,.1),'flap',.5);
+  swipe('#pA',T(2,1.4)); sfx(T(2,1.4),'whoosh',.25);
+  tl.fromTo('#nA',{autoAlpha:0},{autoAlpha:1,duration:.3,immediateRender:false},T(2,3.0));
+  tl.fromTo('#oA',{autoAlpha:0,x:-20},{autoAlpha:1,x:0,duration:.3,immediateRender:false},T(2,5.6)); sfx(T(2,5.6),'tick',.4);
+
+  // 3 SALE DEED = OWNER (agreement stays, deed lands over it)
+  out('#h2',T(3,-.2)); hin('#h3',T(3,0)); tl.to('#docAW',{x:-40,rotation:-7,scale:.92,duration:.4},T(3,0));
+  drop('#docBW',T(3,.1)); sfx(T(3,.1),'flap',.5);
+  tl.fromTo('#seal',{scale:2,rotation:-30,autoAlpha:0},{scale:1,rotation:0,autoAlpha:1,duration:.25,ease:'power4.in',immediateRender:false},T(3,3.0)); sfx(T(3,3.25),'thud',.7);
+  swipe('#pB',T(3,5.3)); sfx(T(3,5.4),'ding',.5);
+
+  // 4 REGISTRATION + 2 WITNESSES
+  out(['#h3','#docAW','#docBW','#seal'],T(4,-.2)); hin('#h4',T(4,0)); drop('#regW',T(4,.2)); sfx(T(4,.2),'flap',.5);
+  tl.to('#w1',{drawSVG:'100%',duration:.6},T(4,5.5)); sfx(T(4,5.5),'type',.3); tl.to('#w2',{drawSVG:'100%',duration:.6},T(4,6.1)); sfx(T(4,6.1),'type',.3);
+
+  // 5 REGISTER THE AGREEMENT TOO, else a second buyer
+  out(['#h4','#regW'],T(5,-.2)); hin('#h5',T(5,0)); drop('#b1',T(5,.4)); sfx(T(5,.4),'pop',.4);
+  tl.fromTo('#b2',{x:260,autoAlpha:0},{x:0,autoAlpha:1,duration:.6,ease:'emph',immediateRender:false},T(5,4.2)); sfx(T(5,4.2),'whoosh',.35);
+  show2('#cross',T(5,5.8)); tl.to('#cx1',{drawSVG:'100%',duration:.18},T(5,5.8)); tl.to('#cx2',{drawSVG:'100%',duration:.18},T(5,6.0)); sfx(T(5,5.9),'thud',.6);
+  slam('#regd',T(5,6.4));
+  function show2(s,t){tl.fromTo(s,{autoAlpha:0},{autoAlpha:1,duration:.01,immediateRender:false},t);}
+
+  // 6 ~90 DAYS
+  out(['#h5','#b1','#b2','#cross','#regd'],T(6,-.2)); hin('#h6',T(6,0)); drop('#calW',T(6,.1));
+  counter($('#calN'),1,90,T(6,.4),2.4,x=>Math.round(x)); sfx(T(6,.4),'tick',.35); sfx(T(6,2.8),'ding',.5);
+
+  // 7 ONE-LINE EXPLANATION
+  out(['#h6','#calW'],T(7,-.2)); hin('#h7',T(7,0));
+  drop('#q1W',T(7,2.2)); sfx(T(7,2.2),'flap',.5); drop('#q2W',T(7,5.9)); sfx(T(7,5.9),'flap',.5);
+
+  // 8 LAWYER
+  out(['#h7','#q1W','#q2W'],T(8,-.2)); hin('#h8',T(8,0)); slam('#law',T(8,.6)); tl.fromTo('#disc',{autoAlpha:0},{autoAlpha:1,duration:.3,immediateRender:false},T(8,1));
+
+  // END
+  tl.fromTo('#end',{autoAlpha:0},{autoAlpha:1,duration:.3,immediateRender:false},END); sfx(END,'flap',.5);
+  tl.fromTo('#end .h',{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,immediateRender:false},END+.2);
+  tl.fromTo('#end img, #end .u',{y:30,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,stagger:.12,immediateRender:false},END+.6); sfx(END+.6,'shimmer',.4);
+
+  const cap=$('#cap');
+  CAP.forEach((line,li)=>{ const parts=line.split('|'), tot=parts.join('').length; let t=S[li];
+    parts.forEach(p=>{ const d=LEN[li]*p.length/tot; const el=document.createElement('div'); el.className='c'; el.innerHTML=`<span>${p}</span>`; cap.appendChild(el);
+      gsap.set(el,{autoAlpha:0}); tl.fromTo(el,{autoAlpha:0},{autoAlpha:1,duration:.05,immediateRender:false},t);
+      tl.to(el,{autoAlpha:0,duration:.05},t+d-.04); t+=d; }); });
+  tl.to({}, {duration:.01}, DUR);
+
+  // finish layer: motion stepped to 12 fps, grain re-seeded on every step
+  const gr=$('#grain'), base=window.__seek, GR=rng(5), OFF=Array.from({length:9},()=>[Math.round(GR()*40),Math.round(GR()*40)]);
+  window.__seek=t=>{const q=Math.floor(t*12)/12; base(q); const o=OFF[Math.floor(t*12)%9]; gr.style.transform=`translate(${-o[0]}px,${-o[1]}px)`;};
+});
+</script></body></html>

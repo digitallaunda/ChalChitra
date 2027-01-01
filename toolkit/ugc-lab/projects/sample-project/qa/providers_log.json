@@ -1,0 +1,91 @@
+[
+ {
+  "beat": "hook",
+  "clip": "projects/sample-project/generated/hook.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:44:22"
+ },
+ {
+  "beat": "detail",
+  "clip": "projects/sample-project/generated/detail.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:44:25"
+ },
+ {
+  "beat": "cta",
+  "clip": "projects/sample-project/generated/cta.mp4",
+  "provider": "endcard",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:44:26"
+ },
+ {
+  "beat": "hook",
+  "clip": "projects/sample-project/generated/hook.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:20"
+ },
+ {
+  "beat": "detail",
+  "clip": "projects/sample-project/generated/detail.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:22"
+ },
+ {
+  "beat": "cta",
+  "clip": "projects/sample-project/generated/cta.mp4",
+  "provider": "endcard",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:24"
+ },
+ {
+  "beat": "hook",
+  "clip": "projects/sample-project/generated/hook.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:42"
+ },
+ {
+  "beat": "detail",
+  "clip": "projects/sample-project/generated/detail.mp4",
+  "provider": "local_broll",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:45"
+ },
+ {
+  "beat": "cta",
+  "clip": "projects/sample-project/generated/cta.mp4",
+  "provider": "endcard",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:45:47"
+ },
+ {
+  "beat": "detail (test)",
+  "clip": "generated/test/wan_test.mp4",
+  "provider": "hf_space:zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "cost_gbp": 0.0,
+  "uploaded_to": "huggingface.co",
+  "asset": "assets/product_lifestyle.jpg (fictional placeholder)",
+  "at": "2026-10-15T22:49:00"
+ },
+ {
+  "beat": "detail",
+  "clip": "projects/sample-project/generated/detail.mp4",
+  "provider": "manual_import",
+  "cost_gbp": 0.0,
+  "uploaded_to": null,
+  "at": "2026-10-15T22:49:39"
+ }
+]

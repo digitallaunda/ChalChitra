@@ -1,0 +1,100 @@
+{
+ "file": "projects/sample-project/exports/sample-project_v3.mp4",
+ "checks": [
+  {
+   "check": "file exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "file size > 100 KB",
+   "ok": true,
+   "detail": "2.09 MB"
+  },
+  {
+   "check": "video stream",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "audio stream",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "resolution",
+   "ok": true,
+   "detail": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "detail": "30.00"
+  },
+  {
+   "check": "codec h264",
+   "ok": true,
+   "detail": "h264"
+  },
+  {
+   "check": "pixel format yuv420p",
+   "ok": true,
+   "detail": "yuv420p"
+  },
+  {
+   "check": "codec aac",
+   "ok": true,
+   "detail": "aac"
+  },
+  {
+   "check": "duration",
+   "ok": true,
+   "detail": "10.00s (target 10.0s)"
+  },
+  {
+   "check": "audio/video length match",
+   "ok": true,
+   "detail": "video 10.00s, audio 10.00s"
+  },
+  {
+   "check": "no black segments >= 0.3s",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no frozen video >= 2.5s",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "loudness near target",
+   "ok": true,
+   "detail": "-15.1 LUFS (target -14)"
+  },
+  {
+   "check": "no clipping (true peak <= -0.5 dBFS)",
+   "ok": true,
+   "detail": "-1.5 dBFS"
+  },
+  {
+   "check": "no silence >= 3s",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "captions inside safe zone",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "AI disclosure label present",
+   "ok": true,
+   "detail": "AI-generated footage \u00b7 Sample video"
+  }
+ ],
+ "frames": "projects/sample-project/qa/v3_contact_sheet.jpg",
+ "third_parties_received_assets": [
+  "huggingface.co"
+ ],
+ "passed": true
+}

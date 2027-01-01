@@ -1,0 +1,34 @@
+project: sample-project
+style: broll_only
+duration_s: 10.0
+beats:
+- id: hook
+  start: 0.0
+  duration: 3.88
+  shot: product
+  line: Meet the demo bottle, made for a pipeline test.
+  uses_facts:
+  - 0
+  visual:
+    image: assets/product_front.jpg
+    prompt: ''
+- id: detail
+  start: 3.88
+  duration: 2.45
+  shot: lifestyle
+  line: Teal body, black cap.
+  uses_facts:
+  - 1
+  visual:
+    image: assets/product_lifestyle.jpg
+    prompt: ''
+- id: cta
+  start: 6.33
+  duration: 3.67
+  shot: endcard
+  line: Sample only. Swap in your real brief.
+  uses_facts:
+  - cta
+  visual:
+    image: assets/product_front.jpg
+    prompt: ''

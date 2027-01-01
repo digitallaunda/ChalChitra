@@ -1,0 +1,627 @@
+{
+ "V01": {
+  "actual": "The lost art of the hook.",
+  "likes": 36910,
+  "ours": [
+   "Your hooks feel like clickbait? Then study the first page of a novel.",
+   "A hook is not the first three seconds of your video.",
+   "If a creative director ever asked you \"what's the hook?\", listen up.",
+   "What if a pair of flying pants is the best hook lesson?",
+   "Why does nobody tell designers that a book cover needs a hook?"
+  ],
+  "jaccard": [
+   0.0,
+   0.14,
+   0.1,
+   0.12,
+   0.11
+  ],
+  "frames": [
+   "F01",
+   "F21",
+   "F03",
+   "F14",
+   "F15"
+  ]
+ },
+ "V02": {
+  "actual": "Very few brands have taste like Gap right now.",
+  "likes": 31798,
+  "ours": [
+   "Stop casting culture into your ads. Do this instead.",
+   "Gap isn't making ads. Watch what they make instead.",
+   "Your brand says it has taste? Then prove it the way Gap does.",
+   "Client wants price and features in the voiceover? Show them this Gap ad.",
+   "Why does nobody tell designers that having taste is not enough?"
+  ],
+  "jaccard": [
+   0.0,
+   0.06,
+   0.14,
+   0.06,
+   0.07
+  ],
+  "frames": [
+   "F04",
+   "F21",
+   "F01",
+   "F01",
+   "F15"
+  ]
+ },
+ "V03": {
+  "actual": "2026 will be the year of process as art, and I'll show you how.",
+  "likes": 20750,
+  "ours": [
+   "Your finished work no longer stops anyone? Then show how you made it.",
+   "Why build the rig by hand when AI can fake it better?",
+   "The Apple TV logo animation didn't go viral just because it looked good.",
+   "Stop opening with the final image. Open with the setup.",
+   "What if your behind-the-scenes is a better ad than your ad?"
+  ],
+  "jaccard": [
+   0.07,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F26",
+   "F21",
+   "F04",
+   "F14"
+  ]
+ },
+ "V04": {
+  "actual": "Beyond ripping pages out of niche magazines, here are the best sources for visuals you can't find on Pinterest.",
+  "likes": 11574,
+  "ours": [
+   "Your mood board looks like everyone else's? Then get off the algorithm.",
+   "You've been building mood boards you can't actually execute.",
+   "Stop pulling references from Pinterest. Here's where this art director looks instead.",
+   "Most designers never look for references on talent agency websites.",
+   "Seven years of my art director bookmarks, in one minute."
+  ],
+  "jaccard": [
+   0.0,
+   0.05,
+   0.05,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F05",
+   "F04",
+   "F11",
+   "F12"
+  ]
+ },
+ "V05": {
+  "actual": "All of these ads have a shared visual lineage.",
+  "likes": 10654,
+  "ours": [
+   "Stop copying the ad you love. Trace its technique back instead.",
+   "Need sports motion in a static image? Then shoot it in pieces.",
+   "This photo technique comes from a man who disliked photography.",
+   "Most art directors don't know these ads share the same visual DNA.",
+   "What if one frame could hold a whole time-lapse?"
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.0,
+   0.17,
+   0.0
+  ],
+  "frames": [
+   "F04",
+   "F01",
+   "F24",
+   "F11",
+   "F14"
+  ]
+ },
+ "V06": {
+  "actual": "This can't be a coincidence.",
+  "likes": 9934,
+  "ours": [
+   "Feel like you have to make everything faster? Rosalia just did the opposite.",
+   "Stop hiding your process. Apple just released the making of a logo.",
+   "The finished design isn't the art anymore.",
+   "Don't tell me nobody cares how you got to the final design.",
+   "If you design for a living, stop skipping straight to the result."
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F04",
+   "F21",
+   "F02",
+   "F03"
+  ]
+ },
+ "V07": {
+  "actual": "If you make videos on Instagram and YouTube, you need to be using these unique viral transitions to level up your videos.",
+  "likes": 9262,
+  "ours": [
+   "Nobody watching your videos yet? Good.",
+   "If you edit videos, I made 200 transitions for you.",
+   "What if the only person you need to prove it to is you?",
+   "Stop waiting for people to believe in your videos.",
+   "Don't tell me you can't make it as a creator."
+  ],
+  "jaccard": [
+   0.07,
+   0.14,
+   0.07,
+   0.07,
+   0.07
+  ],
+  "frames": [
+   "F01",
+   "F03",
+   "F14",
+   "F04",
+   "F02"
+  ]
+ },
+ "V08": {
+  "actual": "I think you could treat your home more like a film set.",
+  "likes": 4367,
+  "ours": [
+   "Think your home is too messy to film in? Grab some tape.",
+   "Stop cleaning your whole place before you film. Do this instead.",
+   "Don't tell me your apartment isn't nice enough to shoot content in.",
+   "Most people don't know interior designers break a room into shots.",
+   "My living room is completely empty, and I still shoot content here."
+  ],
+  "jaccard": [
+   0.25,
+   0.08,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F04",
+   "F02",
+   "F11",
+   "F24"
+  ]
+ },
+ "V09": {
+  "actual": "This framing technique is one of the simplest ways you can create visual shorthand and communicate an idea super quickly.",
+  "likes": 3487,
+  "ours": [
+   "Client keeps asking for a bigger logo? Turn the logo into the frame.",
+   "Your logo doesn't have to sit in the corner.",
+   "What if one visual device gave you endless ads?",
+   "Time Magazine built a whole campaign out of its red border.",
+   "The simplest ad idea is also the easiest one to get wrong."
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.12,
+   0.0,
+   0.17
+  ],
+  "frames": [
+   "F01",
+   "F21",
+   "F14",
+   "F24",
+   "F21"
+  ]
+ },
+ "V10": {
+  "actual": "If you ever want to be an art director or creative director, you need to understand ideas that scale.",
+  "likes": 3409,
+  "ours": [
+   "Creative director says it's not a big idea? Draw a triangle.",
+   "A cool ad is not a big idea.",
+   "If your campaigns feel like random ads, you're missing one thing.",
+   "Someone should have taught you what a big idea actually is.",
+   "Don't tell me you can't come up with big ideas."
+  ],
+  "jaccard": [
+   0.13,
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "frames": [
+   "F01",
+   "F21",
+   "F03",
+   "F23",
+   "F02"
+  ]
+ },
+ "V11": {
+  "actual": "How do you sell brands?",
+  "likes": 3365,
+  "ours": [
+   "Client can't picture your idea? Stop explaining it.",
+   "Don't tell me the client just didn't get your concept.",
+   "If you pitch concepts to brands, here's how art directors mock them up.",
+   "You've been pitching your wildest ideas wrong.",
+   "What if your wildest concept looked real before the client meeting?"
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.11,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F02",
+   "F03",
+   "F05",
+   "F14"
+  ]
+ },
+ "V12": {
+  "actual": "This art direction technique is simple but powerful.",
+  "likes": 3160,
+  "ours": [
+   "Stuck on a concept? Stop trying to be clever. Read the headline literally.",
+   "Frozen margaritas. How would you show that in one image?",
+   "Most designers don't know the visual idea is already hiding in the copy.",
+   "Stop brainstorming metaphors. Do this with your headline instead.",
+   "Don't tell me you have no idea for this brief."
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F20",
+   "F11",
+   "F04",
+   "F02"
+  ]
+ },
+ "V13": {
+  "actual": "Storytelling isn't talent, it's a four-letter formula top creators use.",
+  "likes": 3028,
+  "ours": [
+   "People scrolling past your videos? Stop guessing. Use this four-letter formula.",
+   "If you make short videos, memorize these four letters.",
+   "Every video you post, do these four things in order.",
+   "Don't tell me you don't know what to say in a video.",
+   "You've been structuring your short videos wrong."
+  ],
+  "jaccard": [
+   0.25,
+   0.07,
+   0.07,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F03",
+   "F25",
+   "F02",
+   "F05"
+  ]
+ },
+ "V14": {
+  "actual": "Where do you find taste?",
+  "likes": 2555,
+  "ours": [
+   "Don't tell me you just weren't born with good taste.",
+   "Think you don't have good taste? There's a shortcut, and a long way.",
+   "Good taste now takes more than liking the cool thing.",
+   "This is what someone should have taught you about taste.",
+   "Is it possible to have great taste without years of training your eye?"
+  ],
+  "jaccard": [
+   0.14,
+   0.1,
+   0.11,
+   0.12,
+   0.1
+  ],
+  "frames": [
+   "F02",
+   "F01",
+   "F21",
+   "F23",
+   "F26"
+  ]
+ },
+ "V15": {
+  "actual": "This is how to create a portfolio spec project with your friends.",
+  "likes": 2255,
+  "ours": [
+   "You don't need a client to shoot a campaign for your dream brand.",
+   "No dream clients in your portfolio? Stop waiting. Make a spec campaign.",
+   "I made a full campaign for a brand that never hired me.",
+   "Don't tell me your portfolio is empty because nobody's hired you yet.",
+   "If your portfolio doesn't show the work you want, do a spec project."
+  ],
+  "jaccard": [
+   0.0,
+   0.17,
+   0.0,
+   0.09,
+   0.33
+  ],
+  "frames": [
+   "F21",
+   "F01",
+   "F19",
+   "F02",
+   "F03"
+  ]
+ },
+ "V16": {
+  "actual": "Your creative workflow doesn't belong on your desktop.",
+  "likes": 1680,
+  "ours": [
+   "Swipe file nobody on your team can see? Put it on one board.",
+   "If you hoard reference images, here's the exact creative process I use.",
+   "Stop building mood boards alone. Do this instead.",
+   "What if one board took you from the brief to the final selects?",
+   "Messy references everywhere? One click turns them into a clean mood board."
+  ],
+  "jaccard": [
+   0.0,
+   0.09,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F03",
+   "F04",
+   "F14",
+   "F01"
+  ]
+ },
+ "V17": {
+  "actual": "Music is a cornerstone of my personal creative direction, my personal brand, and these are the exact songs I license on Musicbed.",
+  "likes": 1415,
+  "ours": [
+   "If you make videos, these are the exact songs I use.",
+   "Stop using music that could sit under anyone's video.",
+   "Your video feels generic? It might be the song you picked.",
+   "The music in your video is not background.",
+   "Why does nobody talk about how to pick music for a video?"
+  ],
+  "jaccard": [
+   0.15,
+   0.06,
+   0.0,
+   0.08,
+   0.07
+  ],
+  "frames": [
+   "F03",
+   "F04",
+   "F01",
+   "F21",
+   "F15"
+  ]
+ },
+ "V18": {
+  "actual": "Six ways to hook viewers in the first three seconds.",
+  "likes": 1004,
+  "ours": [
+   "People keep scrolling past your videos? Steal these six opening lines.",
+   "Stop guessing your first line. Use one of these six.",
+   "How should your video start? A question? A result? A warning?",
+   "Don't tell me you don't know how to start your video.",
+   "Six ways to start a video, each with a line you can copy."
+  ],
+  "jaccard": [
+   0.07,
+   0.17,
+   0.0,
+   0.0,
+   0.15
+  ],
+  "frames": [
+   "F01",
+   "F04",
+   "F20",
+   "F02",
+   "F25"
+  ]
+ },
+ "V19": {
+  "actual": "Here's how I'd find 100 content ideas in one hour.",
+  "likes": 825,
+  "ours": [
+   "Staring at a blank page again? You need twenty creators, not more ideas.",
+   "Don't tell me you don't know what to post.",
+   "A hundred proven video ideas. Here's the method.",
+   "Stop coming up with content ideas from scratch. Do this instead.",
+   "You don't need a new idea for your next video."
+  ],
+  "jaccard": [
+   0.07,
+   0.0,
+   0.09,
+   0.17,
+   0.0
+  ],
+  "frames": [
+   "F01",
+   "F02",
+   "F19",
+   "F04",
+   "F21"
+  ]
+ },
+ "V20": {
+  "actual": "Art direction and video editing.",
+  "likes": 809,
+  "ours": [
+   "Your editor keeps missing the vision? Don't start with timing notes.",
+   "Your video editor probably knows more than you do.",
+   "Stop exporting a PNG for every title on your social videos.",
+   "Art directors, more of you will be working with video editors. Listen up.",
+   "Endless back and forth with your video editor? Learn to edit yourself."
+  ],
+  "jaccard": [
+   0.0,
+   0.14,
+   0.0,
+   0.2,
+   0.09
+  ],
+  "frames": [
+   "F01",
+   "F21",
+   "F04",
+   "F03",
+   "F01"
+  ]
+ },
+ "V21": {
+  "actual": "Five ways to make people watch your videos longer.",
+  "likes": 775,
+  "ours": [
+   "Viewers leaving halfway through your videos? Then show the result before you start.",
+   "Stop telling viewers what you're about to do. Do this instead.",
+   "Answering the question too early kills your watch time.",
+   "Five ways to keep people watching your videos till the very end.",
+   "Don't tell me your hook is good if people still leave halfway."
+  ],
+  "jaccard": [
+   0.07,
+   0.0,
+   0.08,
+   0.33,
+   0.08
+  ],
+  "frames": [
+   "F01",
+   "F04",
+   "F06",
+   "F25",
+   "F02"
+  ]
+ },
+ "V22": {
+  "actual": "How I'd grow an Instagram account from zero in five steps.",
+  "likes": 698,
+  "ours": [
+   "If I had to grow a new account from zero, here's what I'd do.",
+   "Videos stuck at low views? Then stop starting from a blank page.",
+   "Stop moving on after a video works. Do this instead.",
+   "What if your next video idea already has proof people care?",
+   "What I wish I knew before I posted my first video."
+  ],
+  "jaccard": [
+   0.44,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F03",
+   "F01",
+   "F04",
+   "F14",
+   "F13"
+  ]
+ },
+ "V23": {
+  "actual": "The art direction of good versus wicked.",
+  "likes": 615,
+  "ours": [
+   "Everyone's talking about the Wicked marketing. Designers should be looking at something else.",
+   "Brand looks different in every partner's hands? Wicked fixed that with two colors.",
+   "Why is nobody talking about the art direction behind the Wicked campaign?",
+   "Green doesn't mean wicked. Pink didn't always mean sweet. Wicked's campaign uses that.",
+   "Most people missed it, but Wicked's whole story is hidden in two colors."
+  ],
+  "jaccard": [
+   0.07,
+   0.07,
+   0.3,
+   0.07,
+   0.0
+  ],
+  "frames": [
+   "F21",
+   "F01",
+   "F15",
+   "F21",
+   "F11"
+  ]
+ },
+ "V24": {
+  "actual": "The seven level Instagram growth pyramid from least important to most important.",
+  "likes": 579,
+  "ours": [
+   "Your hook is not the most important part of your video.",
+   "I ranked seven things creators obsess over, from least to most important.",
+   "What matters most for views? Hooks? Editing? Posting time? None of them.",
+   "Posting every day and still not growing? You're fixing the wrong thing.",
+   "Don't tell me you're not growing because you post at the wrong time."
+  ],
+  "jaccard": [
+   0.1,
+   0.25,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frames": [
+   "F21",
+   "F25",
+   "F20",
+   "F01",
+   "F02"
+  ]
+ },
+ "V25": {
+  "actual": "Here are three art direction techniques I use to create this.",
+  "likes": 528,
+  "ours": [
+   "I made this without shooting a single frame.",
+   "Stock footage always looks like stock footage? Then layer it like a motion designer.",
+   "Stop scrolling past the boring stock clips. Those are your building blocks.",
+   "Don't tell me stock footage can't look art directed.",
+   "Three steps to turn plain stock clips into something that feels intentional."
+  ],
+  "jaccard": [
+   0.0,
+   0.0,
+   0.0,
+   0.08,
+   0.07
+  ],
+  "frames": [
+   "F19",
+   "F01",
+   "F04",
+   "F02",
+   "F25"
+  ]
+ }
+}

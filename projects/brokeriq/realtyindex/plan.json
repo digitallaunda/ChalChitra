@@ -1,0 +1,17 @@
+{
+  "_about": "Content plan of this IP (skill content-plan). Topics are added with plan.py add.",
+  "pillars": [
+    "Location snapshot",
+    "Infra ka asar",
+    "Location vs location",
+    "Rate ki chaal"
+  ],
+  "cta": {
+    "type": "question",
+    "keyword": "",
+    "asset": "none"
+  },
+  "min_refs": 15,
+  "topics": [],
+  "refs": []
+}

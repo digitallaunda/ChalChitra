@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <!-- Lightbulb — rounded bulb body -->
+  <path
+    d="M24 7
+       C18 7 13 12 13 18
+       C13 22.5 15.5 26.5 19 28.5
+       L19 34
+       C19 35.1 19.9 36 21 36
+       L27 36
+       C28.1 36 29 35.1 29 34
+       L29 28.5
+       C32.5 26.5 35 22.5 35 18
+       C35 12 30 7 24 7 Z"
+    stroke="#D4A574" stroke-width="2" stroke-linejoin="round" fill="none"/>
+  <!-- Base flat lines — bulb threads -->
+  <line x1="20" y1="37.5" x2="28" y2="37.5" stroke="#D4A574" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="21" y1="40"   x2="27" y2="40"   stroke="#D4A574" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Brain-hint network inside: 3 nodes + 2 links -->
+  <circle cx="24" cy="17" r="1.5" fill="#D4A574"/>
+  <circle cx="20" cy="22" r="1.5" fill="#D4A574"/>
+  <circle cx="28" cy="22" r="1.5" fill="#D4A574"/>
+  <line x1="24" y1="17" x2="20" y2="22" stroke="#D4A574" stroke-width="1" stroke-linecap="round"/>
+  <line x1="24" y1="17" x2="28" y2="22" stroke="#D4A574" stroke-width="1" stroke-linecap="round"/>
+  <line x1="20" y1="22" x2="28" y2="22" stroke="#D4A574" stroke-width="1" stroke-linecap="round"/>
+  <!-- Wordmark -->
+  <text x="52" y="31" font-family="system-ui, sans-serif" font-weight="700" font-size="20" fill="white">Broker<tspan fill="#D4A574">IQ</tspan></text>
+</svg>

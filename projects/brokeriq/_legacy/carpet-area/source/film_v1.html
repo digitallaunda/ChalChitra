@@ -1,0 +1,233 @@
+<!doctype html>
+<!-- BrokerIQ: Carpet vs Built-Up vs Super Built-Up. 9:16, 62 s. Blueprint style.
+     Facts: source/article.md (see source/script.md). Brand: mzzi.in (#0a0a0a, #1ed760, #ff6b6b, #f7f6f3). -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/DrawSVGPlugin.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<style>
+  :root{--bg:#0a0a0a;--g:#1ed760;--r:#ff6b6b;--w:#f7f6f3;--mut:#7a7772;--line:rgba(30,215,96,.10)}
+  html,body,#stage{background:var(--bg)}
+  body{font-family:'Space Grotesk',sans-serif;color:var(--w)}
+  #grid{position:absolute;inset:-80px;background-image:
+      linear-gradient(var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px),
+      linear-gradient(rgba(30,215,96,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(30,215,96,.04) 1px,transparent 1px);
+    background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+  #vign{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 45%,transparent 40%,rgba(0,0,0,.75))}
+  .mono{font-family:'JetBrains Mono',monospace}
+  #tag{position:absolute;top:236px;left:70px;font:700 26px 'JetBrains Mono';letter-spacing:4px;color:var(--g)}
+  #tag i{display:inline-block;width:14px;height:14px;background:var(--g);margin-right:14px;vertical-align:1px}
+  .head{position:absolute;left:70px;right:140px;top:290px;font:700 104px/1 'Space Grotesk';letter-spacing:-3px}
+  .head .sub{display:block;font:500 34px/1.3 'JetBrains Mono';letter-spacing:0;color:var(--mut);margin-top:22px}
+  .head em{font-style:normal;color:var(--g)} .head b{color:var(--r)}
+  #plan{position:absolute;left:90px;top:600px;width:900px;height:760px;overflow:visible}
+  .dim{font:700 26px 'JetBrains Mono';fill:var(--w)}
+  .room{font:500 22px 'JetBrains Mono';fill:var(--mut);letter-spacing:2px}
+  .chip{position:absolute;font:700 26px 'JetBrains Mono';padding:8px 16px;border-radius:8px;background:var(--w);color:var(--bg);letter-spacing:1px}
+  .chip.red{background:var(--r);color:var(--bg)}
+  #bars{position:absolute;left:70px;right:140px;top:680px}
+  .bar{position:relative;height:150px;margin-bottom:46px}
+  .bar .fill{position:absolute;left:0;top:44px;height:96px;border-radius:10px;transform-origin:left center}
+  .bar .lab{font:700 30px 'JetBrains Mono';letter-spacing:2px;color:var(--mut)}
+  .bar .num{position:absolute;right:0;top:0;font:700 34px 'JetBrains Mono'}
+  .bar .val{position:absolute;left:24px;top:62px;font:700 56px 'Space Grotesk';color:var(--bg)}
+  #big65{position:absolute;left:70px;top:1290px;font:700 64px 'Space Grotesk';color:var(--g)}
+  #calc{position:absolute;left:70px;right:140px;top:640px;padding:46px 48px;border:3px solid rgba(247,246,243,.2);border-radius:28px;background:rgba(10,10,10,.85)}
+  #calc .row{font:500 44px/1.35 'JetBrains Mono';margin-bottom:26px}
+  #calc .row span{color:var(--mut)}
+  #calc .res{font:700 120px/1 'Space Grotesk';letter-spacing:-3px}
+  #calc .res small{font:500 40px 'JetBrains Mono';letter-spacing:0;color:var(--mut)}
+  #r1{color:var(--w)} #r2{color:var(--r)}
+  #stamp{position:absolute;left:250px;top:830px;width:580px;padding:26px 30px;border:8px solid var(--g);border-radius:18px;color:var(--g);
+    font:700 72px/1 'Space Grotesk';text-align:center;transform:rotate(-8deg);background:rgba(10,10,10,.7)}
+  #stamp small{display:block;font:700 30px 'JetBrains Mono';margin-top:14px;letter-spacing:2px}
+  #list{position:absolute;left:70px;right:140px;top:720px}
+  .it{display:flex;gap:30px;align-items:flex-start;margin-bottom:60px;font:700 58px/1.12 'Space Grotesk'}
+  .it .ck{flex:0 0 84px;height:84px;border-radius:50%;background:var(--g);color:var(--bg);font:700 54px/84px 'Space Grotesk';text-align:center}
+  .it.warn .ck{background:var(--r)}
+  .it .t small{display:block;font:500 32px 'JetBrains Mono';color:var(--mut);margin-top:10px}
+  #cap{position:absolute;left:70px;right:140px;top:1392px;height:110px;text-align:center}
+  #cap .c{position:absolute;left:0;right:0;font:700 48px/1.15 'Space Grotesk'}
+  #cap .c span{background:var(--w);color:var(--bg);padding:4px 16px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  #end{position:absolute;inset:0;background:var(--bg);text-align:center;z-index:30}
+  #end .k{position:absolute;left:0;right:0;top:640px;font:700 30px 'JetBrains Mono';letter-spacing:6px;color:var(--g)}
+  #end .h{position:absolute;left:80px;right:80px;top:720px;font:700 88px/1.05 'Space Grotesk';letter-spacing:-2px}
+  #end img{position:absolute;left:50%;top:1060px;width:440px;margin-left:-220px;filter:invert(1)}
+  #end .u{position:absolute;left:0;right:0;top:1190px;font:500 38px 'JetBrains Mono';color:var(--mut)}
+</style></head><body>
+<div id="stage">
+  <div id="grid"></div><div id="vign"></div>
+  <div id="tag"><i></i>BROKERIQ · LEGAL &amp; RERA</div>
+
+  <div class="head" id="h1a"><b>1200</b> SQ FT?</div>
+  <div class="head" id="h1b">ASLI JAGAH: <em>780</em></div>
+  <div class="head" id="h2">3 SIZES<span class="sub">ek hi flat ke</span></div>
+  <div class="head" id="h3"><em>CARPET</em> AREA<span class="sub">deewaron ke andar ka floor</span></div>
+  <div class="head" id="h4">BUILT-UP<span class="sub">carpet + walls + balcony</span></div>
+  <div class="head" id="h5">SUPER BUILT-UP<span class="sub">built-up + common areas</span></div>
+  <div class="head" id="h6">EK 3BHK<span class="sub">example from the article</span></div>
+  <div class="head" id="h7">ASLI RATE<span class="sub">usable space pe</span></div>
+  <div class="head" id="h8">RERA <em>2016</em><span class="sub">price carpet area pe</span></div>
+  <div class="head" id="h9">BROKER KA <em>MANTRA</em></div>
+
+  <svg id="plan" viewBox="0 0 900 760">
+    <defs>
+      <pattern id="hatchW" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#f7f6f3" stroke-width="5" stroke-opacity=".55"/></pattern>
+      <pattern id="hatchR" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="18" stroke="#ff6b6b" stroke-width="6" stroke-opacity=".6"/></pattern>
+    </defs>
+    <!-- super built-up 820x660 / built-up 733x590 / carpet 661x532: areas in ratio 1200:960:780 -->
+    <path id="bandS" fill="url(#hatchR)" fill-rule="evenodd" d="M40 50h820v660H40z M83.5 85h733v590h-733z"/>
+    <path id="bandB" fill="url(#hatchW)" fill-rule="evenodd" d="M83.5 85h733v590h-733z M119.5 114h661v532h-661z"/>
+    <rect id="floor" x="119.5" y="114" width="661" height="532" fill="#1ed760" fill-opacity=".22"/>
+    <g id="rooms" stroke="#1ed760" stroke-width="4" stroke-opacity=".7">
+      <line class="rl" x1="460" y1="114" x2="460" y2="646"/><line class="rl" x1="119.5" y1="390" x2="460" y2="390"/><line class="rl" x1="460" y1="330" x2="780.5" y2="330"/>
+    </g>
+    <g id="roomT"><text class="room" x="200" y="260">LIVING</text><text class="room" x="200" y="530">BEDROOM</text><text class="room" x="560" y="230">BEDROOM</text><text class="room" x="560" y="500">KITCHEN</text></g>
+    <rect id="oS" x="40" y="50" width="820" height="660" fill="none" stroke="#ff6b6b" stroke-width="6"/>
+    <rect id="oB" x="83.5" y="85" width="733" height="590" fill="none" stroke="#f7f6f3" stroke-width="6"/>
+    <rect id="oC" x="119.5" y="114" width="661" height="532" fill="none" stroke="#1ed760" stroke-width="8"/>
+    <text id="dC" class="dim" x="450" y="626" text-anchor="middle" fill="#1ed760">CARPET ~780</text>
+    <text id="dB" class="dim" x="450" y="668" text-anchor="middle">BUILT-UP ~960</text>
+    <text id="dS" class="dim" x="450" y="744" text-anchor="middle" style="fill:#ff6b6b">SUPER BUILT-UP 1200</text>
+  </svg>
+  <div class="chip red" id="cL" style="left:130px;top:592px">LOBBY</div>
+  <div class="chip red" id="cF" style="left:800px;top:900px">LIFT</div>
+  <div class="chip red" id="cT" style="left:60px;top:1080px">STAIRS</div>
+  <div class="chip" id="fav" style="left:520px;top:530px;background:var(--r)">BUILDER'S FAVOURITE</div>
+
+  <div id="bars">
+    <div class="bar" id="b1"><div class="lab">SUPER BUILT-UP</div><div class="num">100%</div><div class="fill" style="width:100%;background:var(--r)"></div><div class="val" id="v1">0</div></div>
+    <div class="bar" id="b2"><div class="lab">BUILT-UP</div><div class="num">~80%</div><div class="fill" style="width:80%;background:var(--w)"></div><div class="val" id="v2">0</div></div>
+    <div class="bar" id="b3"><div class="lab">CARPET</div><div class="num">~65%</div><div class="fill" style="width:65%;background:var(--g)"></div><div class="val" id="v3">0</div></div>
+  </div>
+  <div id="big65">Asli jagah: sirf 65%</div>
+
+  <div id="calc">
+    <div class="row" id="c1">₹60 L <span>÷</span> 1200 <span>sq ft</span></div>
+    <div class="res" id="r1">₹<span id="n1">0</span> <small>bataya</small></div>
+    <div style="height:56px"></div>
+    <div class="row" id="c2">₹60 L <span>÷</span> 780 <span>carpet</span></div>
+    <div class="res" id="r2">₹<span id="n2">0</span> <small>asli</small></div>
+  </div>
+
+  <div id="stamp">PRICE ON CARPET<small>RERA · 2016</small></div>
+
+  <div id="list">
+    <div class="it" id="i1"><div class="ck">✓</div><div class="t">Har flat carpet area ke rate pe compare karo<small>₹ per sq ft of carpet</small></div></div>
+    <div class="it warn" id="i2"><div class="ck">!</div><div class="t">Loading 35% se zyada?<small>builder se sawaal poocho</small></div></div>
+  </div>
+
+  <div id="cap"></div>
+
+  <div id="end"><div class="k">BROKERIQ</div><div class="h">Field ka gyaan.<br>Broker ki bhasha mein.</div>
+    <img src="assets/mzzi-logo.png" alt="MZZI Digital"><div class="u">mzzi.in/brokeriq</div></div>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script>
+gsap.registerPlugin(DrawSVGPlugin);
+// VO line starts (0.25 s gaps) and lengths, from vo/*.wav
+const LEN=[6.33,2.05,4.69,4.17,7.30,10.43,8.29,4.97,8.08], S=[]; {let t=.3; LEN.forEach(d=>{S.push(+t.toFixed(2)); t+=d+.25;});}
+const T=(l,o=0)=>S[l-1]+o, DUR=62.4, END=T(9)+LEN[8]+.25;
+window.__vo = S.map((t,i)=>({file:`vo/l${i+1}.wav`,t}));
+const CAP=[
+ 'Builder bolta hai|1200 sq ft.|Par asli jagah?|Sirf 780.','Kyunki flat ke|teen size hote hain.',
+ 'Carpet area.|Deewaron ke andar ka floor,|jahan aap chalte ho.','Built-up.|Carpet + deewaron ki motai|+ balcony.',
+ 'Super built-up.|Upar se lobby, lift|aur seedhiyon ka hissa.|Sabse bada number,|isliye builder ka favourite.',
+ 'Ek 3BHK.|Super built-up 1200,|built-up lagbhag 960,|carpet lagbhag 780.|Yaani sirf 65%.',
+ 'Rate ₹5,000 per sq ft,|total ₹60 lakh.|Par asli jagah pe rate|₹7,692 per sq ft.',
+ '2016 ke RERA ke baad|price carpet area pe|batana zaroori hai.',
+ 'Toh har flat ko|carpet area ke rate pe|compare karo.|Loading 35% se zyada?|Builder se sawaal poocho.'];
+
+ready(() => {
+  const H=['#h1a','#h1b','#h2','#h3','#h4','#h5','#h6','#h7','#h8','#h9'];
+  gsap.set([...H,'#plan','#bandS','#bandB','#floor','#rooms','#roomT','#oS','#oB','#oC','#dC','#dB','#dS','.chip','#bars','.bar','#big65',
+            '#calc','#c1','#r1','#c2','#r2','#stamp','#list','.it','#end','#tag'],{autoAlpha:0});
+  gsap.set(['#oS','#oB','#oC','.rl'],{drawSVG:'0%'});
+  gsap.set('.bar .fill',{scaleX:0});
+  tl.to('#grid',{x:-120,y:-120,duration:DUR,ease:'none'},0);
+  tl.to('#tag',{autoAlpha:1,duration:.4},.1);
+  const hin=(h,t)=>tl.fromTo(h,{y:50,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:'emph',immediateRender:false},t);
+  const hout=(h,t)=>tl.to(h,{y:-40,autoAlpha:0,duration:.25,ease:'exit'},t);
+  const show=(s,t,d=.4)=>tl.fromTo(s,{autoAlpha:0},{autoAlpha:1,duration:d,immediateRender:false},t);
+  const hide=(s,t,d=.3)=>tl.to(s,{autoAlpha:0,duration:d},t);
+  const pop=(s,t)=>tl.fromTo(s,{scale:.4,autoAlpha:0},{scale:1,autoAlpha:1,duration:.4,ease:'back.out(2.2)',immediateRender:false},t);
+
+  // 1 HOOK: 1200 announced, real space only 780
+  show('#plan',T(1),.01);
+  hin('#h1a',T(1,.1)); sfx(T(1,.1),'thud',.7);
+  tl.fromTo('#oS',{drawSVG:'0%',autoAlpha:1},{drawSVG:'100%',duration:.9,ease:'power2.inOut',immediateRender:false},T(1,.6)); show('#dS',T(1,1.2));
+  sfx(T(1,.6),'whoosh',.4);
+  hout('#h1a',T(1,5.2)); hin('#h1b',T(1,5.4)); sfx(T(1,5.42),'ding',.6);
+  tl.fromTo('#oC',{drawSVG:'0%',autoAlpha:1},{drawSVG:'100%',duration:.7,ease:'power2.inOut',immediateRender:false},T(1,5.0));
+  show('#floor',T(1,5.4),.5); show('#dC',T(1,5.5));
+  tl.fromTo('#plan',{scale:1},{scale:1.04,duration:6,ease:'none',transformOrigin:'50% 50%',immediateRender:false},T(1));
+
+  // 2 THREE SIZES: all three outlines
+  hout('#h1b',T(2,-.2)); hin('#h2',T(2,0)); sfx(T(2,0),'whoosh',.35);
+  tl.fromTo('#oB',{drawSVG:'0%',autoAlpha:1},{drawSVG:'100%',duration:.7,immediateRender:false},T(2,.3)); show('#dB',T(2,.6));
+  tl.to('#plan',{scale:1,duration:.6},T(2,0));
+  [['#oC',T(2,.9)],['#oB',T(2,1.2)],['#oS',T(2,1.5)]].forEach(([s,t])=>{tl.to(s,{strokeWidth:14,duration:.15,yoyo:true,repeat:1},t); sfx(t,'tick',.4);});
+
+  // 3 CARPET: the floor you walk on
+  hout('#h2',T(3,-.2)); hin('#h3',T(3,0));
+  tl.to(['#oB','#oS','#dB','#dS'],{opacity:.18,duration:.4},T(3,0));
+  tl.to('#floor',{attr:{'fill-opacity':.42},duration:.5},T(3,.4)); sfx(T(3,.4),'pop',.4);
+  show('#rooms',T(3,1),.01); tl.to('.rl',{drawSVG:'100%',duration:.6,stagger:.2},T(3,1)); show('#roomT',T(3,1.8),.5); sfx(T(3,1),'type',.3);
+
+  // 4 BUILT-UP: + walls + balcony
+  hout('#h3',T(4,-.2)); hin('#h4',T(4,0));
+  tl.to(['#oB','#dB'],{opacity:1,duration:.3},T(4,0)); tl.to('#floor',{attr:{'fill-opacity':.22},duration:.3},T(4,0));
+  show('#bandB',T(4,.9),.5); sfx(T(4,.9),'pop',.4);
+  tl.fromTo('#bandB',{opacity:0},{opacity:1,duration:.5,immediateRender:false},T(4,.9));
+  tl.to('#bandB',{opacity:.5,duration:.2,yoyo:true,repeat:3},T(4,2.6)); sfx(T(4,2.8),'tick',.4);
+
+  // 5 SUPER BUILT-UP: + lobby, lift, stairs = builder's favourite
+  hout('#h4',T(5,-.2)); hin('#h5',T(5,0));
+  tl.to(['#oS','#dS'],{opacity:1,duration:.3},T(5,0)); show('#bandS',T(5,.5),.5); sfx(T(5,.5),'whoosh',.35);
+  pop('#cL',T(5,2.2)); sfx(T(5,2.2),'pop',.45); pop('#cF',T(5,2.65)); sfx(T(5,2.65),'pop',.45); pop('#cT',T(5,3.9)); sfx(T(5,3.9),'pop',.45);
+  pop('#fav',T(5,5.9)); sfx(T(5,5.9),'boom',.45); shake('#fav',T(5,6.2),10,4);
+
+  // 6 NUMBERS: 1200 / 960 / 780 = 65%
+  hout('#h5',T(6,-.2)); hout(['#cL','#cF','#cT','#fav'],T(6,-.2)); hin('#h6',T(6,0));
+  tl.to('#plan',{autoAlpha:.08,duration:.4},T(6,0)); show('#bars',T(6,.2),.01);
+  [[1,3.0,1200],[2,4.4,960],[3,6.3,780]].forEach(([i,o,v])=>{
+    show(`#b${i}`,T(6,o-.3),.3); tl.to(`#b${i} .fill`,{scaleX:1,duration:.7,ease:'emph'},T(6,o-.3));
+    counter($(`#v${i}`),0,v,T(6,o-.2),.7,x=>(i>1?'~':'')+Math.round(x)); sfx(T(6,o-.2),'tick',.45);});
+  pop('#big65',T(6,9.2)); sfx(T(6,9.25),'ding',.55);
+
+  // 7 RATE: 5,000 told vs 7,692 real
+  hout(['#h6','#bars','#big65'],T(7,-.2)); hin('#h7',T(7,0)); show('#calc',T(7,0),.3);
+  show('#c1',T(7,.1)); show('#r1',T(7,.2)); counter($('#n1'),0,5000,T(7,.2),.8,x=>Math.round(x).toLocaleString('en-IN')); sfx(T(7,.25),'type',.35);
+  show('#c2',T(7,3.8)); show('#r2',T(7,4.9)); counter($('#n2'),5000,7692,T(7,4.9),1.4,x=>Math.round(x).toLocaleString('en-IN'));
+  sfx(T(7,4.9),'riser',.35); sfx(T(7,6.4),'boom',.55); shake('#r2',T(7,6.4),14,5);
+
+  // 8 RERA 2016: stamp on carpet
+  hout(['#h7','#calc'],T(8,-.2)); hin('#h8',T(8,0));
+  tl.to('#plan',{autoAlpha:1,duration:.4},T(8,0)); tl.to(['#bandS','#bandB','#oS','#oB','#dS','#dB'],{opacity:.15,duration:.4},T(8,0));
+  tl.to('#floor',{attr:{'fill-opacity':.5},duration:.4},T(8,.3));
+  tl.fromTo('#stamp',{scale:2.4,autoAlpha:0},{scale:1,autoAlpha:1,duration:.28,ease:'power4.in',immediateRender:false},T(8,2.2));
+  sfx(T(8,2.48),'thud',.8); shake('#stage',T(8,2.5),8,3);
+
+  // 9 MANTRA
+  hout(['#h8','#stamp'],T(9,-.2)); tl.to('#plan',{autoAlpha:.08,duration:.4},T(9,-.2)); hin('#h9',T(9,0)); show('#list',T(9,0),.01);
+  tl.fromTo('#i1',{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,immediateRender:false},T(9,.3)); sfx(T(9,.3),'ding',.45);
+  tl.fromTo('#i2',{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,immediateRender:false},T(9,3.8)); sfx(T(9,3.8),'notif',.45);
+
+  // END CARD
+  show('#end',END,.35); sfx(END,'whoosh',.4);
+  tl.fromTo('#end .h',{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,immediateRender:false},END+.2);
+  tl.fromTo('#end img, #end .u',{y:30,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,stagger:.12,immediateRender:false},END+.6); sfx(END+.6,'shimmer',.4);
+
+  // CAPTIONS: phrase chunks spread over each VO line by text length (approximate, not word-timed)
+  const cap=$('#cap');
+  CAP.forEach((line,li)=>{ const parts=line.split('|'), tot=parts.join('').length; let t=S[li];
+    parts.forEach((p,pi)=>{ const d=LEN[li]*p.length/tot; const el=document.createElement('div'); el.className='c'; el.innerHTML=`<span>${p}</span>`; cap.appendChild(el);
+      gsap.set(el,{autoAlpha:0}); tl.fromTo(el,{y:16,autoAlpha:0},{y:0,autoAlpha:1,duration:.12,immediateRender:false},t);
+      tl.to(el,{autoAlpha:0,duration:.08},t+d-.04); t+=d; }); });
+  tl.to({}, {duration:.01}, DUR);
+});
+</script></body></html>

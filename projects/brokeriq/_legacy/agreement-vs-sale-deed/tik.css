@@ -1,0 +1,38 @@
+/* {CLIENT} — TikTok series tokens + components */
+:root{--navy:#00006e;--ink:#0b0f1e;--ink2:#141a33;--yellow:#FAE31E;--green:#22e07a;--red:#ff4757;--white:#fff;--muted:#9aa0bf;
+  --glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.14);--r:34px}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+body{font-family:Poppins,system-ui,sans-serif;color:#fff;font-variant-numeric:lining-nums tabular-nums;-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+.scene{position:absolute;inset:0;overflow:hidden}
+.center{position:absolute;left:0;right:0;text-align:center}
+/* TikTok-native caption boxes: each line sits on its own white plate */
+.hook{position:absolute;left:80px;right:80px;text-align:center;z-index:40}
+.hook .ln{display:inline-block;margin:5px 0;background:#fff;color:#111;font:800 54px/1.55 Poppins;padding:6px 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hook.dark .ln{background:#111;color:#fff}
+.hook .w{display:inline-block}
+.big{font:800 96px/1.02 Poppins;letter-spacing:-2.5px}
+.glass{background:var(--glass);border:2px solid var(--line);border-radius:var(--r);backdrop-filter:blur(18px);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+/* iPhone */
+.phone{position:absolute;left:50%;width:600px;height:1180px;margin-left:-300px;border-radius:84px;background:#05070f;border:12px solid #20263f;box-shadow:0 60px 120px rgba(0,0,0,.6),inset 0 0 0 2px #333b5f;overflow:hidden}
+.phone .island{position:absolute;left:50%;top:22px;width:170px;height:46px;margin-left:-85px;border-radius:30px;background:#000;z-index:5}
+.notif{position:absolute;left:24px;right:24px;display:flex;gap:20px;align-items:flex-start;padding:24px 26px;border-radius:34px;background:rgba(40,44,60,.82);backdrop-filter:blur(20px);box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.notif .ic{flex:0 0 72px;height:72px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:40px}
+.notif .tx b{display:block;font:600 28px Poppins}.notif .tx span{display:block;font:400 28px/1.3 Poppins;color:#e7e9f5;margin-top:4px}
+.notif .tm{position:absolute;right:26px;top:22px;font-size:22px;color:#aab}
+/* app UI */
+.field{position:relative;background:#fff;color:#111;border-radius:22px;padding:22px 26px;font:500 34px Poppins;min-height:96px}
+.field small{display:block;font:600 22px Poppins;color:#8a8fa8;letter-spacing:.08em;margin-bottom:4px}
+.caret{display:inline-block;width:3px;height:34px;background:#00006e;vertical-align:-6px;margin-left:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;border-radius:999px;font:800 44px Poppins;padding:28px 54px}
+.badge{display:inline-flex;align-items:center;gap:14px;border-radius:999px;padding:14px 28px;font:700 30px Poppins}
+.check{flex:0 0 64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.card3{position:absolute;left:100px;right:100px;height:150px;display:flex;align-items:center;gap:28px;padding:0 34px;font:700 40px/1.15 Poppins}
+/* CTA */
+.cta{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 38%,#1a1f6e 0%,#0b0f1e 70%)}
+.cta .logo{position:absolute;left:50%;top:250px;width:420px;margin-left:-210px;border-radius:40px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.fine{position:absolute;left:100px;right:100px;text-align:center;font:500 24px/1.4 Poppins;color:rgba(255,255,255,.6)}
+#grain{position:absolute;inset:0;z-index:95;opacity:.05;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.8) 1px,transparent 1px);background-size:3px 3px}
+#fx{position:absolute;inset:0;z-index:30;pointer-events:none}
+.mask{display:block;overflow:hidden;padding:.04em 0 .2em;margin-bottom:-.16em}

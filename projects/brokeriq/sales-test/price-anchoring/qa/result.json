@@ -1,0 +1,209 @@
+{
+ "pass": true,
+ "blockers": 0,
+ "warnings": 4,
+ "film_sha256": "87b61280032aa4f17dc0f6c15d247a49d9ac40d56a19d929f168989ef44f62b5",
+ "date": "2026-12-06 22:49:58",
+ "results": [
+  [
+   "OK",
+   "TECH",
+   "resolution 1080x1920 (need 1080x1920)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "frame rate 30/1 (need 30/1)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "audio aac (need aac)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "duration 59.5 s (target 12-60, hard limit 90)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "file size 7 MB (target <= 50, hard limit 100)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "loudness -14.3 LUFS (need -14 ± 1.5)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "true peak -2.3 dBFS (need <= -1.0)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "dead air: none"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "motion in the first 0.6 s: frame difference 7.60 (need >= 0.4; 0 = frozen opening)"
+  ],
+  [
+   "OK",
+   "SCENE",
+   "no frozen stretch of 2.5 s or more"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "hooks designed by the hook-designer agent (Fable 5.2)"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "a hook was chosen by the user (CHOSEN: in source/hooks.md)"
+  ],
+  [
+   "OK",
+   "BRAND",
+   "brand check ok"
+  ],
+  [
+   "OK",
+   "FACTS",
+   "the script passed script.py check, is unchanged since, and was approved by the user"
+  ],
+  [
+   "OK",
+   "LAYOUT",
+   "no off-frame, unsafe, overlapping, unreadable or empty stretches found"
+  ],
+  [
+   "OK",
+   "SCENE",
+   "no crowded or unchanging stretches"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "hook text fully visible at 0.1s (need text by 0.5 s)"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "VO lengths in film.html match the wav files"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "captions: 9 entries for 9 VO lines"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "captions use the measured word times from source/captions.json"
+  ],
+  [
+   "OK",
+   "CAPTIONS",
+   "caption text matches the script word for word"
+  ],
+  [
+   "OK",
+   "CAPTIONS",
+   "every caption phrase is 6 words or fewer"
+  ],
+  [
+   "OK",
+   "SOUND",
+   "43 SFX cues"
+  ],
+  [
+   "OK",
+   "VOICE",
+   "source/vo.txt is the approved script, unchanged"
+  ],
+  [
+   "WARN",
+   "VOICE",
+   "l3: 199 WPM (window 105-195): \"Client हर price को पहले सुने price से नापता है.\""
+  ],
+  [
+   "OK",
+   "VOICE",
+   "9 lines transcribed (heard text is in the report for the reviewer)"
+  ],
+  [
+   "WARN",
+   "SYNC",
+   "\"नंबर\" shown at 0.1s, said at about 19.0s"
+  ],
+  [
+   "WARN",
+   "SYNC",
+   "\"anchor\" shown at 42.5s, said at about 49.1s"
+  ],
+  [
+   "WARN",
+   "SYNC",
+   "\"नहीं\" shown at 42.5s, said at about 14.0s"
+  ],
+  [
+   "OK",
+   "FACTS",
+   "facts sheet passed facts.py check and has not changed since"
+  ],
+  [
+   "OK",
+   "FACTS",
+   "2 numbers on screen/captions all found in the source"
+  ],
+  [
+   "OK",
+   "FACTS",
+   "every word on screen comes from the approved script, the facts sheet or the brand"
+  ],
+  [
+   "OK",
+   "COMPLIANCE",
+   "no banned claim words"
+  ],
+  [
+   "OK",
+   "COMPLIANCE",
+   "topic type \"sales\" needs no disclaimer"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "assets ok: 0 logged files"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "6 sources carry a licence note"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "no long passage copied from a copyrighted source"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "NOTES.md with decisions and what was learned"
+  ],
+  [
+   "OK",
+   "NOVELTY",
+   "opening and key frames differ from the other episodes"
+  ],
+  [
+   "OK",
+   "NOVELTY",
+   "the hook line is new in this IP"
+  ]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "BrokerIQ",
+  "tag": "BROKERIQ",
+  "tagline": "Field ka gyaan.<br>Broker ki bhasha mein.",
+  "url": "mzzi.in/brokeriq",
+  "logo": "brand/logo.svg",
+  "logo_alt": "BrokerIQ",
+  "colors": {
+    "brand_dark": "#0a0a0a",
+    "brand_green": "#1ed760",
+    "brand_red": "#ff6b6b",
+    "brand_light": "#f7f6f3"
+  },
+  "voice": {
+    "engine": "edge",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+10%",
+    "hook_rate": "+25%",
+    "fx": 0
+  },
+  "audience": "Indian real-estate brokers; Hinglish, Hindi words in Devanagari for the voice",
+  "locked": true
+}

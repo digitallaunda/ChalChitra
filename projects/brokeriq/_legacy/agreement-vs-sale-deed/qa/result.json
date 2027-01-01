@@ -1,0 +1,119 @@
+{
+ "pass": false,
+ "blockers": 3,
+ "warnings": 2,
+ "film_sha256": "017d85f931750ba5d7c4cf0721b7cdd407f5cae50ae0cdb7b1791fa90ab5f736",
+ "date": "2026-11-29 22:22:11",
+ "results": [
+  [
+   "OK",
+   "TECH",
+   "resolution 1080x1920 (need 1080x1920)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "frame rate 30/1 (need 30/1)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "audio aac (need aac)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "duration 54.4 s (target 15-60, hard limit 90)"
+  ],
+  [
+   "BLOCKER",
+   "TECH",
+   "file size 104 MB (target <= 50, hard limit 100)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "loudness -14.2 LUFS (need -14 ± 1.5)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "true peak -2.7 dBFS (need <= -1.0)"
+  ],
+  [
+   "OK",
+   "TECH",
+   "dead air: none"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "motion in the first 0.6 s: frame difference 7.90 (need >= 0.4; 0 = frozen opening)"
+  ],
+  [
+   "BLOCKER",
+   "HOOK",
+   "hooks designed by the hook-designer agent (Fable 5.2)"
+  ],
+  [
+   "BLOCKER",
+   "HOOK",
+   "a hook was chosen by the user (CHOSEN: in source/hooks.md)"
+  ],
+  [
+   "WARN",
+   "BRAND",
+   "video is not inside an IP (legacy layout): no brand check possible"
+  ],
+  [
+   "OK",
+   "LAYOUT",
+   "no off-frame, unsafe, overlapping or empty stretches found"
+  ],
+  [
+   "OK",
+   "HOOK",
+   "hook text fully visible at 0.5s (need text by 0.5 s)"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "VO lengths in film.html match the wav files"
+  ],
+  [
+   "OK",
+   "TIMING",
+   "captions: 8 entries for 8 VO lines"
+  ],
+  [
+   "OK",
+   "SOUND",
+   "24 SFX cues"
+  ],
+  [
+   "OK",
+   "VOICE",
+   "8 lines transcribed (heard text is in the report for the reviewer)"
+  ],
+  [
+   "WARN",
+   "FACTS",
+   "no source/facts.md: numbers checked against article.md only"
+  ],
+  [
+   "OK",
+   "FACTS",
+   "1 numbers on screen/captions all found in the source"
+  ],
+  [
+   "OK",
+   "NOVELTY",
+   "opening frame differs from sibling episodes"
+  ],
+  [
+   "OK",
+   "RIGHTS",
+   "NOTES.md with decisions and asset/licence notes"
+  ]
+ ]
+}

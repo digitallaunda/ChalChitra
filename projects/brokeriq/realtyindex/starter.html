@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- {{BRAND}} / RealtyIndex episode. 9:16. Branding is LOCKED in ../style.css + ../ip.js (see ../STYLE.md).
+     Here you write only this episode's beats: headlines, cut-outs, numbers, timings. No new colours, no new fonts. -->
+<html><head><meta charset="utf-8">
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/DrawSVGPlugin.min.js"></script>
+<link rel="stylesheet" href="tik.css">
+<link rel="stylesheet" href="../style.css">
+<style>/* episode-only layout (positions and sizes). Colours via var(--...) only. */
+</style></head><body>
+<div id="stage">
+  <svg id="fiber" width="1080" height="1920"><filter id="f1"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .48  0 0 0 0 .36  0 0 0 .55 0"/></filter><rect width="1080" height="1920" filter="url(#f1)"/></svg>
+  <div id="tag">{{TAG}}</div>
+
+  <!-- EPISODE BEATS: one .head per beat + its cut-outs -->
+  <div class="head" id="h1">TODO <span class="hl">hook</span></div>
+
+  <svg id="grain" width="1160" height="2000"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0"/></filter><rect width="1160" height="2000" filter="url(#g)"/></svg>
+  <div id="cap"></div>
+  <div id="end"><div class="k">{{BRAND}}</div><div class="h">{{TAGLINE}}</div><img src="{{LOGO}}" alt="{{LOGO_ALT}}"><div class="u">{{URL}}</div></div>
+  <canvas id="fx"></canvas>
+</div>
+<script src="tik.js"></script>
+<script src="../ip.js"></script>
+<script>
+const LEN = [3.0];                                   // seconds of vo/l1.wav, vo/l2.wav, ... (from vo.py output)
+const { S, T, END, DUR } = IP.timing(LEN);
+const CAP = ['TODO caption|chunks per line'];        // one entry per VO line
+ready(() => {
+  IP.tornAll();
+  gsap.set(['.head'], { autoAlpha: 0 });
+  // beat 1 (hook): something must already move at t=0
+  IP.headIn('#h1', T(1, 0));
+
+  IP.captions(CAP, S, LEN); IP.endcard(END); IP.finish(DUR);
+});
+</script></body></html>
